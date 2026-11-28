@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-11-28 07:55 UTC
+> Last Updated: 2026-11-28 13:21 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **FREIGHTLINER 23-10742-050 - Screw - Cap, Hex Head** (~90% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BQWPPM7W
-- **Lucky Lucky: A Halo City Crime File** (~91% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GH8FK4T1
-- **Allied Brass F-30-RP-ORB 18 Inch Refrigerator Pull, Oil Rubbed Bronze** (~89% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B004J4DIXE
-- **Dare to be Free: From Loneliness to Empowerment** (~88% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1953241735
-- **Christmas Coloring Book** (~88% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CQY3QNF2
-- **The Bridge: How to Launch Your Career through a Legal Internship** (~89% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1632818108
-- **Sunshine 79 Women's Over The Shoulder Bralette Bikini Swimsuit Top, Multi//Feel Good Paisley, 10** (~85% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CCX4S1QS
-- **Neutral Luxe Abstracts 2 Panel Set Canvas Print Abstract Wall Art by Art Remedy, Silver Frame, 30 x 30** (~86% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G141WVKG
-- **Freewire Mesh Lightly Lined Bra** (~85% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08Q3V8DFJ
-- **Die Pathologische Luge Und Die Psychisch Abnormen Schwindler (1891) (German Edition)** (~75% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1166815706
-- **Pentel e-Sharp Mechanical Pencil, Medium Point, 0.7 mm, Blue, 1 each** (~85% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00006IEHR
-- **Senior Center Social Hour: 300 Conversation Starters for Group Activities — Icebreakers, Memory Lane & Discuss** (~85% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GWDJ762M
-- **TOSSWARE RESERVE 8oz Stacking Rocks, SET OF 24, Premium Quality, Dishwasher Safe & Heat Resistant Unbreakable ** (~84% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GQ65SDDR
-- **Essai sur la littérature russe contenant une liste des gens de lettres russes qui se sont dustingués depuis le** (~76% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543723437
-- **Why Do We Need Plants?: An Illustrated Guide** (~85% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1835690076
-- **Parrot Paddles NFL Carolina Panthers PU Leather Backpack (Wordmark)** (~78% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9QLRRVK
-- **Vince Camuto V-Neck MINI Ruffle Sleeve Blouse Dark Jade** (~84% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GKCP5LKY
-- **Note sur quelques antiquités découvertes en Suède (French Edition)** (~80% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543720608
-- **Sunshine 79 Women's Triangle Halter Bikini Swimsuit Top, Multi//Disco Dream, 14** (~82% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJCLGXY2
-- **FP-2878168S** (~84% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2WZZ5JM
-- **Ausha Racer Shorts - Sage S** (~82% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FPZPHJ3S
-- **Silicone Penrose Drain, Sterile, Premium, 18" x 0.25",25,Case,DYND50520** (~76% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FP5GPQC1
-- **Art Remedy Muted Daydream Canvas Minimalist Boho, Black Frame, 16" x 24"** (~78% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DT9T1VR3
-- **Exploring Human Diversity An Anthropological Journey** (~83% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8463869130
-- **Cahier de Compte Budget Familial Kakeibo: Livre de Comptes Annuel - Agenda Non Daté pour la Gestion Budgétaire** (~83% off, verified 2026-11-28 07:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CJ43GCPQ
+- **Manual of Wire Bending Techniques** (~91% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0867154950
+- **Abraham Lincoln: The Life of America's Sixteenth President (Graphic Nonfiction Biographies)** (~91% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1404251766
+- **Encyclopaedia of Human Races All over the World** (~91% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8121200008
+- **FREIGHTLINER 23-10742-050 - Screw - Cap, Hex Head** (~86% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BQWPPM7W
+- **Lucky Lucky: A Halo City Crime File** (~90% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GH8FK4T1
+- **Christmas Coloring Book** (~86% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CQY3QNF2
+- **Arctix Women's Power Base Layer Crewneck Top, Black, Small** (~89% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B082YLYLXJ
+- **Allied Brass F-30-RP-ORB 18 Inch Refrigerator Pull, Oil Rubbed Bronze** (~87% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B004J4DIXE
+- **Dare to be Free: From Loneliness to Empowerment** (~87% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1953241735
+- **Kenneth Cole Women's Sleeveless Curved Peplum Vest** (~88% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GTMR7S99
+- **OUTDOOR VOICES RecTrek 4" Short** (~88% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FKMTW8BK
+- **ATLS Student Course Manual: Advanced Trauma Life Support** (~88% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1880696029
+- **The Bridge: How to Launch Your Career through a Legal Internship** (~87% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1632818108
+- **Sunshine 79 Women's Over The Shoulder Bralette Bikini Swimsuit Top, Multi//Feel Good Paisley, 10** (~83% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CCX4S1QS
+- **Livre à colorier sur les chevaux: 50 magnifiques portraits de chevaux, détendez-vous et trouvez vos vraies (Fr** (~86% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CNSNG2PG
+- **Neutral Luxe Abstracts 2 Panel Set Canvas Print Abstract Wall Art by Art Remedy, Silver Frame, 30 x 30** (~84% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G141WVKG
+- **Freewire Mesh Lightly Lined Bra** (~83% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08Q3V8DFJ
+- **Julia Cut Out 1PC** (~84% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSF1S547
+- **Répertoire Alphabétique Mots de Passe: Carnet Très Pratique pour les Codes Secrets Internet - Cahier pour vos ** (~85% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CJX9LHCZ
+- **Senior Center Social Hour: 300 Conversation Starters for Group Activities — Icebreakers, Memory Lane & Discuss** (~83% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GWDJ762M
+- **Why Do We Need Plants?: An Illustrated Guide** (~83% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1835690076
+- **Parrot Paddles NFL Carolina Panthers PU Leather Backpack (Wordmark)** (~74% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9QLRRVK
+- **Vince Camuto V-Neck MINI Ruffle Sleeve Blouse Dark Jade** (~82% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GKCP5LKY
+- **Note sur quelques antiquités découvertes en Suède (French Edition)** (~76% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543720608
+- **Sunshine 79 Women's Triangle Halter Bikini Swimsuit Top, Multi//Disco Dream, 14** (~77% off, verified 2026-11-28 13:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJCLGXY2

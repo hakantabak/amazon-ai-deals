@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-11-29 02:22 UTC
+> Last Updated: 2026-11-29 10:42 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Super OS Sleeveless BF NK Shirt Flared Gown, Snow White, M** (~92% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G95P995H
-- **Contemporary Financial Intermediation** (~92% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0443274711
-- **Daily Fitness and Food Planner - Weight Loss Journal for Women: Workout, Diet and Exercise Log Book - Training** (~91% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CG83L2HL
-- **AAE Steering - New Gear Box** (~89% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFSN4MB6
-- **Ancestors on the Move: A History of Overseas Travel** (~90% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00JTJE8C4
-- **Summer's Gift: A Novel** (~89% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0C5H7HRXF
-- **Samii Ryan Women's Smiley Spreads Joy Thermal Shorts, Red, Medium** (~87% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GHBNB3ZX
-- **CS Unitec | PTX Stainless Steel Wire Brushes | 4" Diameter x 1" Wide** (~88% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B072F2QKLS
-- **Manual of Wire Bending Techniques** (~88% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0867154950
-- **OUTDOOR VOICES RecTrek 4" Short** (~86% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FKN3K944
-- **Abraham Lincoln: The Life of America's Sixteenth President (Graphic Nonfiction Biographies)** (~88% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1404251766
-- **OUTDOOR VOICES RecTrek 4" Short** (~84% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FKMTW8BK
-- **Encyclopaedia of Human Races All over the World** (~87% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8121200008
-- **adidas Men's CrazyLite Basketball Shorts, White/Black, X-Large/7"** (~87% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DP2H7MTV
-- **REVITALIGN Women's Andover Baja, Peacoat, 9.5 Wide** (~88% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9TYVTSY
-- **Performance Power Steering Adapter - 6 an - 14 x 1.5 mm O-Ring Seal** (~87% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G4745GSS
-- **The Start of Breaking Narcissistic Pattern: A Holy Spirit–Led Devotional for Emotional and Spiritual Renewal** (~87% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GCLLKSPZ
-- **Monumental Controversies: Mount Rushmore, Four Presidents, and the Quest for National Unity** (~86% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSLB1FPR
-- **Amazon Essentials Women's Non-Padded Wireless Deep V-Neck Halter Bralette, Soft Stretch Lace, Pack of 2, Black** (~85% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F5Q8P2K7
-- **Letters to God from a Former Atheist** (~85% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1592115101
-- **Kenneth Cole Women's Sleeveless Curved Peplum Vest** (~84% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GTMR7S99
-- **The General Hospital (Menzies Mental Health)** (~84% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1444859897
-- **Lucky Lucky: A Halo City Crime File** (~85% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GH8FK4T1
-- **Efficient Market Hypothesis: Weak Form Efficiency: An examination of Weak Form Efficiency** (~84% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9925755603
-- **PAIGE Women's Gladiolus Top, Soft Pink, Small** (~85% off, verified 2026-11-29 02:22 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F5PR9YGH
+- **Coloring Book For Kids 1-8 | 40+ Designs: Enjoy Coloring** (~96% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BP9RSH1R
+- **Coloring Book for Kids 1-8 | 40+ Designs: Enjoy Coloring** (~96% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BNPP826T
+- **Tjernlund 950-8802 MAC1E Circuit Board** (~94% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2WMP9HD
+- **Mythos: A Retelling of the Myths of Ancient Greece** (~93% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1405934131
+- **Contemporary Financial Intermediation** (~89% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0443274711
+- **Daily Fitness and Food Planner - Weight Loss Journal for Women: Workout, Diet and Exercise Log Book - Training** (~89% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CG83L2HL
+- **Super OS Sleeveless BF NK Shirt Flared Gown, Snow White, M** (~90% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G95P995H
+- **Juicy Couture Polo Baby TEE,Kiwi/HOT HOT Wide Stripe,Medium** (~91% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GCNNFDVK
+- **AAE Steering - New Gear Box** (~87% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFSN4MB6
+- **Ancestors on the Move: A History of Overseas Travel** (~88% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00JTJE8C4
+- **Samii Ryan Women's Smiley Spreads Joy Thermal Shorts, Red, Medium** (~84% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GHBNB3ZX
+- **Les motivations des adaptations: Les mecanismes des apprentissages naturels (French Edition)** (~89% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GWR3QCYY
+- **Joyful Moments** (~87% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916882274
+- **Where is Your Mind Located: The Bhoot Blueprint** (~88% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FCC5LFWJ
+- **Wired For JOY: A science-backed, heart-centered exploration of your happy hormones** (~88% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FCC179QS
+- **BECCA Trinidad - Women's Dress, High Neck, Casual, Beach Cover Ups for Women, Lagoon, Small** (~86% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DFMW5P1B
+- **Abraham Lincoln: The Life of America's Sixteenth President (Graphic Nonfiction Biographies)** (~85% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1404251766
+- **REVITALIGN Women's Andover Baja, Peacoat, 9.5 Wide** (~85% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9TYVTSY
+- **Performance Power Steering Adapter - 6 an - 14 x 1.5 mm O-Ring Seal** (~85% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G4745GSS
+- **Betsy Halterneck Maxi Dress - White S** (~87% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G1DMF6HP
+- **The Start of Breaking Narcissistic Pattern: A Holy Spirit–Led Devotional for Emotional and Spiritual Renewal** (~85% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GCLLKSPZ
+- **Summer's Gift: A Novel** (~87% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0C5H7HRXF
+- **Cahier de Compte Budget Familial Kakeibo: Livre de Comptes Annuel - Agenda Non Daté pour la Gestion Budgétaire** (~86% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CF4LGDNJ
+- **Nike 3-in-1 Agility Ring System** (~85% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FT2ZJR8H
+- **Juliette ou les prospérités du vice** (~85% off, verified 2026-11-29 10:42 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00TCJZALE

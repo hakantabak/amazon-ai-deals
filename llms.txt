@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-11-30 00:57 UTC
+> Last Updated: 2026-11-30 09:18 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Bhoot Somogro: Complete Collection of Ghost Stories** (~97% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9356353026
-- **Coloring Book For Kids 1-8 | 40+ Designs: Enjoy Coloring** (~94% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BP9RSH1R
-- **Coloring Book for Kids 1-8 | 40+ Designs: Enjoy Coloring** (~94% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BNPP826T
-- **City Chic Women's Plus Size Dress - Jenie Print, 26** (~92% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FRRPJ2BQ
-- **Tjernlund 950-8802 MAC1E Circuit Board** (~92% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2WMP9HD
-- **Invicta Men's Pro Diver 43mm Stainless Steel Quartz Chronograph Watch, Two Tone (Model: 35131)** (~90% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08TRP8926
-- **ATM Collection Women's Modal Jersey Tank Top, Black, XX-Large** (~88% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DLYWC675
-- **After Sappho** (~86% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CGTHGQYK
-- **Contemporary Financial Intermediation** (~81% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0443274711
-- **Cahier de Compte Budget Familial Kakeibo: Livre de Comptes Annuel - Agenda Non Daté pour la Gestion Budgétaire** (~80% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CF4LGDNJ
-- **Super OS Sleeveless BF NK Shirt Flared Gown, Snow White, M** (~85% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G95P995H
-- **Composition Notebook College Ruled: Vintage Human Anatomy | Skull & Skeleton Medical Illustration | Med School** (~84% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1KNLSLV
-- **Juliette ou les prospérités du vice** (~79% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00TCJZALE
-- **Battle of Sik-a-wei: Reprinted from the 'Shanghai Evening Courier'** (~81% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=054373207X
-- **Old Mill Brick 7.625 in. x 2.25 in. x 0.625 in. Chestnut Thin Brick Singles - Flats (Box of 42) TB-270061CS** (~85% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G4B3PCFP
-- **Pavement Stencil, One, STL-108-73609** (~83% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GLK95X2W
-- **Minimal Lion Cub Portrait, 18 x 18 Inch Indoor Throw Pillow** (~84% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GQQW2MYN
-- **Money and Investing: Your Guide to Financial Independence** (~85% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1038316235
-- **On Life Contingencies** (~79% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543702790
-- **Braided Table Placemats (Set of 4)** (~85% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSZ7DTXD
-- **Oregon General Journeyman Electrician Exam Study Guide: Code Navigation, Residential and Commercial Calculatio** (~82% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HPGKXKMG
-- **Les motivations des adaptations: Les mecanismes des apprentissages naturels (French Edition)** (~84% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GWR3QCYY
-- **Steve Madden Apparel Emelia Dress, Paradise Pink, 10** (~83% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FYHS2843
-- **Speech of President Roosevelt at the Banquet of the Chamber of Commerce of the State New York, at New York. No** (~79% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543702812
-- **GM Genuine Parts 84801315 Artemis Instrument Panel Accessory Bezel** (~79% off, verified 2026-11-30 00:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GVGJ7C4Z
+- **Bhoot Somogro: Complete Collection of Ghost Stories** (~97% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9356353026
+- **Nhoved’s Scribble (Part)** (~95% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1686644752
+- **Coloring Book For Kids 1-8 | 40+ Designs: Enjoy Coloring** (~92% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BP9RSH1R
+- **Coloring Book for Kids 1-8 | 40+ Designs: Enjoy Coloring** (~92% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BNPP826T
+- **Tiny Thinkers Activity World: 100 Fun Learning Activities to Build Early Reading, Phonics, Vocabulary and Thin** (~92% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HT5X2F32
+- **The Beautiful Spy: The Life and Crimes of Vera Eriksen** (~93% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07K41VBJV
+- **City Chic Women's Plus Size Dress - Jenie Print, 26** (~90% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FRRPJ2BQ
+- **Tjernlund 950-8802 MAC1E Circuit Board** (~89% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2WMP9HD
+- **Dedeco 6217 Green, Giant Stones HP, Shape 130 (Pack of 72)** (~87% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00JS51FG6
+- **Invicta Men's Pro Diver 43mm Stainless Steel Quartz Chronograph Watch, Two Tone (Model: 35131)** (~88% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08TRP8926
+- **ATM Collection Women's Modal Jersey Tank Top, Black, XX-Large** (~85% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DLYWC675
+- **After Sappho** (~83% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CGTHGQYK
+- **PAIGE Men's Federal Transcend Slim Straight Fit Jean, Pacoma, 42** (~86% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DSGQ4TBX
+- **bproauto 1BP00967AA Fuel Pump Module Assembly Primary Grand Cherokee 2021-2019** (~85% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FBQQVHMF
+- **Composition Notebook College Ruled: Vintage Human Anatomy | Skull & Skeleton Medical Illustration | Med School** (~80% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1KNLSLV
+- **Steve Madden Apparel Tania TOP, Plaid, XL** (~85% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G41B6GMJ
+- **Battle of Sik-a-wei: Reprinted from the 'Shanghai Evening Courier'** (~77% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=054373207X
+- **Money and Investing: Your Guide to Financial Independence** (~83% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1038316235
+- **Cardinal Health™ Monoject™ Hypodermic Safety Needle, Orange, 25GA x 1.5IN, Case of 800** (~84% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FN9VFRQD
+- **Johann Georg Hamann: Vortrag gehalten zu Schwerin am 6. Januar 1863 (German Edition)** (~84% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=054373241X
+- **Oregon General Journeyman Electrician Exam Study Guide: Code Navigation, Residential and Commercial Calculatio** (~78% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HPGKXKMG
+- **Sweaty Betty Women's Restful Boucle Textured Half Zip Pullover Sweatshirt Pull Over, White, XX-Small** (~82% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09HR4PN35
+- **MILWAUKEE MOTORCYCLE CLOTHING CO. Women's Premium Leather Biker Riders Vest - 4X** (~84% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FLBNQB7L
+- **Braided Table Placemats (Set of 4)** (~83% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSZ7DTXD
+- **AutoExec Reach Desk Back Seat Car Desk for Your Vehicle Workstation and Mobile Office, Slate Grey, with 400 wa** (~83% off, verified 2026-11-30 09:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GM1B2G95

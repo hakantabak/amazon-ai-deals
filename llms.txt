@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-11-30 22:44 UTC
+> Last Updated: 2026-12-01 11:18 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Mi pequeño libro biblia: proberbios 22:6 (Mi pequeño libro biblia para colorear) (Spanish Edition)** (~97% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HQ6DT199
-- **Bhoot Somogro: Complete Collection of Ghost Stories** (~95% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9356353026
-- **Nhoved’s Scribble (Part)** (~93% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1686644752
-- **The Adventures of Scotty the Stottie By Gail Lawler** (~95% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1739711815
-- **Between Mackenzie and Me: Happy 30th Birthday, Princess! Love, Mom** (~93% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08MMYYC28
-- **Organizational Communication** (~93% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0851LZKH1
-- **The Beautiful Spy: The Life and Crimes of Vera Eriksen** (~90% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07K41VBJV
-- **Coloring Book For Kids 1-8 | 40+ Designs: Enjoy Coloring** (~83% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BP9RSH1R
-- **Brainboxes SW504 Switch 4 Ports (SW-504)** (~92% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B011Z7CP4U
-- **Coloring Book for Kids 1-8 | 40+ Designs: Enjoy Coloring** (~83% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BNPP826T
-- **Tiny Thinkers Activity World: 100 Fun Learning Activities to Build Early Reading, Phonics, Vocabulary and Thin** (~88% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HT5X2F32
-- **Dedeco 6217 Green, Giant Stones HP, Shape 130 (Pack of 72)** (~82% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00JS51FG6
-- **ATM Collection Women's Modal Jersey Tank Top, Black, XX-Large** (~73% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DLYWC675
-- **The Density of the Æther: From the Philosophical Magazine for April 1907** (~85% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543704211
-- **1.STATE Short Sleeve Collared Blouse** (~86% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GLHQ9LMJ
-- **Allied Brass W-3/3-BKM 3 Inch Cabinet Pull, Matte Black** (~86% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B008NYTU60
-- **Illustration (Portfolio)** (~83% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00KS1QK7S
-- **bproauto 1BP00967AA Fuel Pump Module Assembly Primary Grand Cherokee 2021-2019** (~80% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FBQQVHMF
-- **Bots and Beasts: What Makes Machines, Animals, and People Smart?** (~84% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=026204594X
-- **Cardinal Health™ Monoject™ Hypodermic Safety Needle, Orange, 25GA x 1.5IN, Case of 800** (~78% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FN9VFRQD
-- **City Chic Women's Plus Size Dress - Jenie Print, 26** (~85% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FRRPJ2BQ
-- **AMUR Women's Jazzlyn Applique Skirt, Pink Opal, 2** (~84% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F6CB8F3Y
-- **CHARLES BY CHARLES DAVID Womens NOOLIE WEDG, Champagne, 6** (~83% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CX65VWM4
-- **Broderick Escutcheon - Pulldown** (~83% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G16LTVRH
-- **DOS PARA MÁS: POEMAS (VERSIÓN ORIGINAL, LIBRO DE BOLSILLO) (Spanish Edition)** (~82% off, verified 2026-11-30 22:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09BF9GMF2
+- **Mi pequeño libro biblia: proberbios 22:6 (Mi pequeño libro biblia para colorear) (Spanish Edition)** (~96% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HQ6DT199
+- **Monthly Bill Payment & Organizer: Bills, Due Dates, Payment Records, Expense Tracking and Monthly Budget Plann** (~97% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HQ5TFNS6
+- **Gastric Sleeve Logbook: Bariatric Surgery Journal to Keep Track of Meals, Calories, Mood, Weight, Medications,** (~94% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CHLL5C4V
+- **Bhoot Somogro: Complete Collection of Ghost Stories** (~91% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9356353026
+- **The Adventures of Scotty the Stottie By Gail Lawler** (~93% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1739711815
+- **Nhoved’s Scribble (Part)** (~88% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1686644752
+- **Between Mackenzie and Me: Happy 30th Birthday, Princess! Love, Mom** (~90% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08MMYYC28
+- **Organizational Communication** (~90% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0851LZKH1
+- **The Beautiful Spy: The Life and Crimes of Vera Eriksen** (~84% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07K41VBJV
+- **Amazon Basics Impact Protection Work Gloves - Cut Level A2, ANSI Level 4 Abrasion, Touchscreen Compatible, 15G** (~89% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CTZTCTYT
+- **A Body-Positive Guide to Self-Love & Wellness: Weight Loss Journal - A Daily Diet and Exercise Journal for Wom** (~89% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GHFMBZRX
+- **Brainboxes SW504 Switch 4 Ports (SW-504)** (~89% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B011Z7CP4U
+- **Goodness All Around** (~86% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1990336728
+- **Tiny Thinkers Activity World: 100 Fun Learning Activities to Build Early Reading, Phonics, Vocabulary and Thin** (~83% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HT5X2F32
+- **FP-4238979** (~85% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2X3WY95
+- **1.STATE Short Sleeve Collared Blouse** (~82% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GLHQ9LMJ
+- **The music of the Temporalists: pocket-size edition** (~85% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1507525850
+- **Cahier De Recettes à Remplir - Mon Livre De Cuisine: Journal Vierge Pour Écrire Vos Repas Préférés - Conservez** (~85% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CL7312KV
+- **FP-RS0034** (~84% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2WY3QRD
+- **Texas Journeyman Electrician Exam Study Guide: Code Navigation, Calculations and a Full 80-Question Practice E** (~82% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HP88HYP5
+- **DOS PARA MÁS: POEMAS (VERSIÓN ORIGINAL, LIBRO DE BOLSILLO) (Spanish Edition)** (~77% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09BF9GMF2
+- **Allied Brass W-3/3-BKM 3 Inch Cabinet Pull, Matte Black** (~82% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B008NYTU60
+- **De la nécessité des études pratiques en médecine légale: Réflexions sur les procès criminels de Peytel et de M** (~76% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543732010
+- **Shoshanna Women's Blushing Meadow Floral Jacquard Silvia Dress, Blush/Kelly Green, 8** (~83% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GKHZ21S7
+- **Illustration (Portfolio)** (~76% off, verified 2026-12-01 11:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00KS1QK7S

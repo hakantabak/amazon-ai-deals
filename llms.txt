@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-03 11:49 UTC
+> Last Updated: 2026-12-04 07:26 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **ICON 12482 Plug, 3/8" MPT (Green)** (~92% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01N9QUE9Z
-- **Whisper of the Archipelago 3: 10 horror tales of Indonesia** (~93% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FSQMW848
-- **Household Inventory: A Simple Home Inventory Record Notebook** (~78% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJ1TN3MX
-- **Sunshine 79 Women's Standard Kimono Swimsuit Cover Up, Ivory//Ivory Coast** (~91% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CXWPSS78
-- **Champion Hanging Toiletry Bag for Men and Women with Hook, Chive** (~91% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FHX1GQWD
-- **Bruce Elegant Forest Walnut .375 in. Thick x 1.5 in. Wide x 78 in. Length Reducer Molding TR3WA250H** (~87% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07FF6GCV3
-- **CPT Changes 2024: An Insider's View** (~90% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1640162860
-- **Cdn TR 1 New Ed** (~90% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=177395444X
-- **Christmas Word Search for Adults & Seniors: Large Print - 80 Cozy Holiday Puzzles with Solutions - Relaxing Wi** (~84% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HRYJSFW8
-- **TRQ Front Left or Right Sway Bar Link** (~86% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
-- **Cdn TR 3 New Ed** (~89% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1773954377
-- **Curative Powers: Medicine and Empire in Stalin’s Central Asia (Russian and East European Studies, 233)** (~86% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0822961296
-- **Rein - Expansion Tank** (~86% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FT1NLS33
-- **Leafen Whispers Across the Faerie Mesh** (~87% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805599232
-- **Zesty Sifts Within the Witch Yaw** (~87% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805648934
-- **Honeyed Wisps Under the Wizard Nub** (~87% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805636278
-- **Alice Corset Top - Tiny Blooms XL** (~86% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWHF6YVW
-- **Golden Dusts Amid the Faerie Husk** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805642243
-- **Oaken Whisks Beneath the Phoenix Carb** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805642065
-- **Quiet Embers Among the Griffin Vane** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805640526
-- **Honeyed Motes Within the Wizard Lash** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805642774
-- **Luminous Shadows** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805653318
-- **Cedar Screes Inside the Phoenix Cobb** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805642464
-- **Leafen Funnels Across the Dragon Heap** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805650092
-- **Silent Reflections of the Radiant** (~88% off, verified 2026-12-03 11:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805652680
+- **Basic ICD-10-CM and ICD-10-PCS Coding, 2022** (~98% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1584268395
+- **SAFAVIEH Braided Indoor/Outdoor Washable Oval Rug 5'x7', Brown BRD313T** (~96% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HLBSS6NG
+- **JACKSON SAFETY, 24550, HLT REPL Parts KIT HALOX&HSL-100 Passive 3024209** (~96% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00IEL0EO4
+- **König Converse Scissors** (~95% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR2R764
+- **Tommy Hilfiger Mens Th Flex Modern Fit Separates Business, Tan, 44W x 34L** (~94% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BL86TDJT
+- **Amazon Essentials Women's Oversized-Fit Cropped Cotton Stretch Poplin Button-Down Shirt, Cream, X-Large** (~92% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FF5FBRZ6
+- **Ultra Game Boys NBA Official Soft Air Mesh Teamster Basketball Shorts - Classic Fit, Milwaukee Bucks, Team Col** (~92% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1QG4SXD
+- **Autotecnica 956701G000 ABS Speed Sensor** (~92% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H3CZXWRZ
+- **Sunshine 79 Women's Triangle Halter Bikini Swimsuit Top, Multi//Monstera, 2** (~91% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJCKBZF3
+- **Amazon Essentials Women's Oversized-Fit Cropped Cotton Stretch Poplin Button-Down Shirt, Blue, Large** (~90% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FF5CFP25
+- **Ultra Game WNBA Official Womens Super Soft Leggings High Waisted Tummy Control No See Through Workout Yoga Pan** (~89% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DPJDFGCB
+- **Team Golf Parrot Paddles NHL Los Angeles Kings Pro-Formance Pickleball Paddle** (~88% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F7HYJJ7N
+- **Draw Near to God: 100 Bible Verses to Deepen Your Faith** (~88% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1978677960
+- **Threadmade Athena Faux Silk Window Curtain and Scarf Set, Sterling - 52" W x 95" L** (~88% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01MXDPTOO
+- **Cdn TR 3 New Ed** (~80% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1773954377
+- **Mizuno Youth Premier Tapered Tweener Pant | Grey | US Youth - Boys Extra Large (XL)** (~89% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D3WQM3WQ
+- **The Secrets of Black Psychology: Understanding and Using the Hidden Forces of Persuasion and Mind Control** (~86% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CTPMGHFH
+- **LIKELY Women's Albie Dress, Black, 0** (~86% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0C4D1MFNY
+- **From Past to President** (~88% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1978543522
+- **Whisper of the Archipelago 3: 10 horror tales of Indonesia** (~87% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FSQMW848
+- **Invicta Aviator Men 45mm Silicone Black Blue Dial Quartz Watch** (~88% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09NY894L1
+- **The Trials of Oscar Wilde: Deviance, Morality, and Late-Victorian Society** (~89% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0300071124
+- **Umber Anthems Under the Griffin Yew** (~80% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=180564212X
+- **Butterfly Grateful: A Kid's Gratitude Journal: Inspiring Prompts and Positive Quotes to Encourage Daily Gratit** (~87% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DK27NFHN
+- **Zesty Sifts Within the Witch Yaw** (~80% off, verified 2026-12-04 07:26 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805648934

@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-05 04:32 UTC
+> Last Updated: 2026-12-05 13:53 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **22 x 17 x 12" Corrugated Boxes** (~98% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJMR98
-- **Pharmacist Word Search Puzzle Book: 50 Fun and Relaxing Word Find Puzzles for Pharmacists and Healthcare Profe** (~94% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GVYNVSRT
-- **00102-04 Introduction to Construction Math TG: Trainee Guide 00102-04** (~91% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0131600052
-- **Grey Pneumatic 3132MD Socket** (~90% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B007QV5C22
-- **The CODD Problem** (~89% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FCY2B5L5
-- **SAFAVIEH Braided Indoor/Outdoor Washable Oval Rug 5'x7', Brown BRD313T** (~90% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HLBSS6NG
-- **Floral Smocked Bodice Keyhole Front Blouse** (~88% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GS7BG9PQ
-- **Nutrition During Pregnancy and Lactation: Exploring New Evidence: Proceedings of a Workshop (Infant Nutrition ** (~89% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0309679249
-- **EU Civil Society: Patterns of Cooperation, Competition and Conflict (Palgrave Studies in European Political So** (~88% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1137500700
-- **The New Structure of Labor Relations: Tripartism and Decentralization** (~88% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0801441846
-- **Sunshine 79 Women's Triangle Halter Bikini Swimsuit Top, Multi//Monstera, 2** (~83% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJCKBZF3
-- **Glacial Falcons** (~87% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9908528661
-- **The Art of Dying: 21st Century Depictions of Death and Dying** (~79% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3031352165
-- **Infinite Petals** (~81% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DPR9729D
-- **Adrianna Papell Women's Beaded Cape High Low Evening Gown with Side Pockets, 18, Light Navy** (~87% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GTMY981V
-- **Risch Heavy-Duty 3-Hole Punched Clear Vinyl Page Protectors, Plastic Sleeves for Menu Binders, Letter-Sized Do** (~86% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJTBMHZF
-- **Aaliyah Chambray Shorts - Dark Wash S** (~86% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWGMXKX1
-- **Waiting for a Love That's Gone** (~80% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9908002201
-- **Dress the Population Women's Georgina One Shoulder Bow Detail Trumpet Gown Long Dress Dress, Peacock Blue, XXL** (~88% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07GCQGBV4
-- **A Blanket of White** (~86% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916799547
-- **Frost-Kissed Stars** (~85% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916796319
-- **The Frozen Song** (~86% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=991679894X
-- **A World at Rest** (~86% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916799075
-- **Dorman 931-257 Front Passenger Side Door Lock Actuator Motor** (~84% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01CS3JSMC
-- **Gottex Positano Triangle Bikini Set - Adjustable Tie Straps, Removable Soft Cups, Low Rise Bottom, Front & Bac** (~80% off, verified 2026-12-05 04:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FMHR2T5T
+- **22 x 17 x 12" Corrugated Boxes** (~98% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJMR98
+- **3M™ Tabbing and Splicing Tape 5699, Clear, 0.10 mm, 1.0 in x 72 yd, Sample** (~92% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G7KF2V9L
+- **Pharmacist Word Search Puzzle Book: 50 Fun and Relaxing Word Find Puzzles for Pharmacists and Healthcare Profe** (~92% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GVYNVSRT
+- **Warriors of the Queen: Fighting Generals of the Victorian Age** (~93% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00HKN4236
+- **Weed Notebook: black&Green journal:: Write Down Your High Ideas Before You Forget Them!** (~92% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B085RNLKJJ
+- **FP-4955975** (~92% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2WW9WMS
+- **Nasty Gal Textured Satin Asymmetric Tie Plunge Mini Dress Champagne** (~92% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9L6T91B
+- **Adams SC1152PK Money Receipt Book,Spiral,2-Part,5 1/4 inches x 11 inches (Pack of 5) (Packaging may vary)** (~91% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07BB3GBK8
+- **Easy FIT Micro Short** (~90% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GD6GV7SJ
+- **Claire One-Piece Swimsuit – V-Neck, Ruched Back, Adjustable Tie, Cheeky Coverage** (~90% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GP883DY5
+- **Profile by Gottex Colette Mesh Tunic Coverup** (~89% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BDPLDMKM
+- **The New Structure of Labor Relations: Tripartism and Decentralization** (~85% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0801441846
+- **Samii Ryan Women's Smiley Positive Vibes Club Sweatpants, Black, Small** (~89% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GKPWCRKT
+- **Allied Brass O-40-PC 8 Inch Door Pull, Polished Chrome** (~88% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B003XVPS3M
+- **Glacial Falcons** (~83% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9908528661
+- **Grey Pneumatic 3132MD Socket** (~87% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B007QV5C22
+- **The CODD Problem** (~86% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FCY2B5L5
+- **00102-04 Introduction to Construction Math TG: Trainee Guide 00102-04** (~88% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0131600052
+- **Aaliyah Chambray Shorts - Dark Wash S** (~83% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWGMXKX1
+- **A Blanket of White** (~83% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916799547
+- **Frost-Kissed Stars** (~81% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916796319
+- **The Frozen Song** (~83% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=991679894X
+- **A World at Rest** (~83% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916799075
+- **Sunshine 79 Women's Bandeau Mio One Piece Swimsuit, Sunshine Solids//Blossom, 14** (~87% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DWQPM3QG
+- **Sounds Senses (Francophone Postcolonial Studies, 12)** (~87% off, verified 2026-12-05 13:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1835537251

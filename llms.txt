@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-06 11:01 UTC
+> Last Updated: 2026-12-06 19:24 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **22 x 17 x 12" Corrugated Boxes** (~95% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJMR98
-- **170mm Shaft x 200mm Bore x 16mm W Metric Oil Seal** (~92% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FT91F6ZF
-- **24th & Ocean Women's Over The Shoulder Tankini Swimsuit Top, Periwinkle//Marseille Floral, 12** (~91% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJ4SGBHD
-- **Nasty Gal Frayed Edge Denim Jacket** (~90% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FB9DMJZZ
-- **Be The Change** (~91% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1737748444
-- **Alternative Techniques for Managing Smart Growth, 2nd Edition** (~89% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0877723850
-- **Parker 172C-8-6-pk5 Fitting, Tube to Pipe, Compression and Male Pipe Branch Tee, 1/2" and 3/8", Forged Brass (** (~90% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B075MMWPBR
-- **Construcao[180g Green Galaxy LP]** (~89% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJ2Q2JC6
-- **Carlisle FoodService Products Kingline Plate with 3 Compartments, Heavy Duty Melamine Dish for Serving, 8.75",** (~90% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00H3UTZE2
-- **Mental Hygiene is The New Dental Hygiene: The Science & Art of Keeping your Mind Clean** (~89% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FYDP559S
-- **Nasty Gal Textured Satin Asymmetric Tie Plunge Mini Dress Champagne** (~86% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9L6T91B
-- **Gottex Beach Life Sleeveless Vest Cover-Up - Removable Tie Belt, One Size Fits Most, Pairs with Terra Beach Li** (~88% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGZKT79J
-- **Profile by Gottex Tutti Frutti D-Cup Scoop Neck Tankini Top - Soft Cups, Adjustable Straps, Bottoms Sold Separ** (~89% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FZXV7HG8
-- **Quantum Parenting: Parenting in the AI Age** (~89% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FKZDF9QX
-- **The Drop Women's Multi Floral Print Dolman Sleeve Mini Dress by @kelclight, M** (~82% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CC4VTH9H
-- **Weed Notebook: black&Green journal:: Write Down Your High Ideas Before You Forget Them!** (~87% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B085RNLKJJ
-- **Austin Short Sleeve Shirt - Chocolate M** (~88% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWGQQ5GB
-- **FP-4955975** (~88% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2WW9WMS
-- **A-to-Z Supply SLSPS4024 Stock Pot, 24 qt, 14" Dia. x 10-3/8" Height, 2-1/4" Welded Handle, with 14" Dia. x 5/8** (~88% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DV3SYK3X
-- **Sounds Senses (Francophone Postcolonial Studies, 12)** (~79% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1835537251
-- **GM Genuine Parts 26491506 Sheer Gray Driver Side Instrument Panel Upper Trim Panel** (~86% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GVGJCC1L
-- **Dress the Population Women's Georgina One Shoulder Bow Detail Trumpet Gown Long Dress Dress, Black, s** (~86% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07D1P2PTN
-- **HUDSON Women's Rosie Trouser W/Forward Seam Black** (~85% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0C9RXZHSZ
-- **Steve Madden Apparel Riyan Dress,Powder Blue, XL** (~85% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FJV1HYX4
-- **3M™ Tabbing and Splicing Tape 5699, Clear, 0.10 mm, 1.0 in x 72 yd, Sample** (~85% off, verified 2026-12-06 11:01 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G7KF2V9L
+- **Bong AirPro W 1 12209 Air-Padded Envelopes Kraft Paper 80 g/m² Self Adhesive with Covering Strips 200 Items Po** (~94% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B004VW6O5I
+- **[Old Version] TurboTax Premier 2022 Tax Software, Federal and State Tax Return [PC/MAC Disc]** (~92% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BGQLZD65
+- **Nissin Cup Noodles Stir Fry Noodles in Sauce, BBQ, 2.89 Ounce (Pack of 1)** (~92% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08KFS2GVH
+- **ProTapes Pro Flex Flexible Butyl All Weather Patch and Shield Repair Tape, 50' Length x 12" Width, Black (Pack** (~92% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00DYN2UFI
+- **170mm Shaft x 200mm Bore x 16mm W Metric Oil Seal** (~90% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FT91F6ZF
+- **Sweaty Betty Women's Power 30" Bootcut Workout Trousers Leggings, Black, X-Small** (~90% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B6CT38X6
+- **Alternative Techniques for Managing Smart Growth, 2nd Edition** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0877723850
+- **Parker 172C-8-6-pk5 Fitting, Tube to Pipe, Compression and Male Pipe Branch Tee, 1/2" and 3/8", Forged Brass (** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B075MMWPBR
+- **Clearly Canadian Mountain Blackberry Sparkling Water, 11 Fl Oz** (~90% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B086W9K5HP
+- **Smaakvolle Slaatjes: Een Culinaire Reis door Frisse En Smakelijke Salades (Dutch Edition)** (~90% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1835509088
+- **Public Health, Disease and Development in Africa (Geographies of Health Series)** (~89% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1138631256
+- **Mental Hygiene is The New Dental Hygiene: The Science & Art of Keeping your Mind Clean** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FYDP559S
+- **Be The Change** (~90% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1737748444
+- **Construcao[180g Green Galaxy LP]** (~85% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJ2Q2JC6
+- **Gottex Beach Life Sleeveless Vest Cover-Up - Removable Tie Belt, One Size Fits Most, Pairs with Terra Beach Li** (~85% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGZKT79J
+- **Gottex Underwire Balconette Bikini Top Swimwear - Adjustable Back Tie, Front & Back Lining, Satin Finish Fabri** (~88% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGKNS4MW
+- **Quantum Parenting: Parenting in the AI Age** (~86% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FKZDF9QX
+- **Beyond the Nation State: Parties in the Era of European Integration** (~88% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1349510424
+- **24th & Ocean Women's Over The Shoulder Tankini Swimsuit Top, Periwinkle//Marseille Floral, 12** (~88% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJ4SGBHD
+- **Profile by Gottex Tutti Frutti Sweetheart Twist Front Tankini - Soft Cups, Adjustable Straps, Bottoms Sold Sep** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FZXT8YV2
+- **Austin Short Sleeve Shirt - Chocolate M** (~86% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWGQQ5GB
+- **Carlisle FoodService Products Kingline Plate with 3 Compartments, Heavy Duty Melamine Dish for Serving, 8.75",** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00H3UTZE2
+- **Nasty Gal Frayed Edge Denim Jacket** (~88% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FB9DMJZZ
+- **IMIRAGEmagazine Issue: #2349: IMIRAGEmagazine** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CX4BP2Y9
+- **Dark Carnival: The Secret World of Tod Browning, Hollywood's Master of Macabre** (~87% off, verified 2026-12-06 19:24 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1685922619

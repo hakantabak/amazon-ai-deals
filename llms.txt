@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-08 20:58 UTC
+> Last Updated: 2026-12-09 05:18 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **The sleepy star that found its smile: The little star that discovered happiness in unexpected places** (~93% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GSQW3YCF
-- **Bilancio di fine esercizio 2025: contabilità esistenziale (perdite incluse) e piano di ripartenza dal 7 gennai** (~92% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GD11J5Q8
-- **LIKELY Women's Driggs Dress, Scarlet, 2** (~83% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01LXYAQNL
-- **AP Products 016-02-194 Bulb #194** (~77% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B012ZYGCPA
-- **Amazon Essentials Women's Oversized-Fit Cropped Cotton Stretch Poplin Button-Down Shirt, Blue, X-Large** (~88% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FF5FGBB8
-- **open isbn (Spanish Edition)** (~69% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1590955390
-- **Surgical Technology: Principles and Practice (Surgical Pathology: A Case Based Approach to Diagnosis)** (~88% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0443127603
-- **Carve Designs Women's Lilly Top, LG** (~85% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0C71VY5Z5
-- **Mirror Defogger 25in Circle** (~86% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G161WVQH
-- **PROFLO PFTPP302 1-1/2" x 8" Plastic Direct Connect Branch Tailpiece with 7/8" OD Branch Connection** (~86% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BRBKWFRP
-- **Amazon Essentials Women's Wide Rib Flared Ankle Pant, Brown, Large** (~85% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09RBK3B4G
-- **Wrangler x Stranger Things Nancy Jean, Bubble Gum Blush, 31 AVG** (~86% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWMQXDT6
-- **Dynarex-4521 Suture Removal Kit, Sterile - 1 Each | 1 Count, Stainless Steel Forceps, Cotton Gauze Sponge, Pla** (~86% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B005DSNIJE
-- **LIKELY Women's LEVI Gown, Scarlet, 8** (~79% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CT6TQFJN
-- **Gottex Textured Pull-On Skirt Cover-Up - Pull-On, Textured Fabric, Side Slit Black** (~85% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDCZMG2F
-- **König Wiltse Gelpi Retractor** (~84% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDQYKB4H
-- **Princess Polly Zami Pleat Top Lemon** (~81% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F255ZK2J
-- **Princess Polly Gustavo Top Beige** (~84% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F258TBDJ
-- **Orange Circle 2021 Leatheresque Large Tabbed Spiral Agenda, August 2020 - December 2021, Flamingo Pink** (~85% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1645130177
-- **adidas Women's Iconisea Ribbed Padded Thin Straps Swimsuit, Pure Teal, 10** (~85% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DVCWYT91
-- **October Harvest: first part.** (~82% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1965632114
-- **Gottex Modest Surplice Skirt with Side Shirring- Adjustable Length, No Inner Brief Swim Bottom, Easy Pull-On D** (~83% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GJ14FFTF
-- **Allen Edmonds Men's Payton Loafer Black Leather 9.5 D** (~80% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HFB388Z9
-- **Dynamic Friction Company Rear Brake Kit Fits 2014-2018 Volkswagen Caddy** (~77% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FCRZ4NWZ
-- **FEL-PRO 22630 R Engine Cylinder Head Gasket** (~67% off, verified 2026-12-08 20:58 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07Z984973
+- **22 x 17 x 12" Corrugated Boxes** (~98% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJMR98
+- **Icon 14807 Spin Fitting, Patch, .75" Pilot x 1.375" OD, White** (~96% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09BZY6K33
+- **Smoking Is Not Cool!: Smoking is Unhealthy** (~94% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G4JCQS25
+- **HCPCS Level II Professional Edition 2023 (HCPCS Level II (American Medical Assn))** (~93% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1640162283
+- **Aviditi Plastic Shipping Tags, 4 3/4" x 2 3/8", Green, Waterproof, Inventory Asset and Product Identification ** (~94% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00K6EIBW4
+- **Guest in Your Own Life: A Psychological Novel About Becoming Present in Your Own Life** (~91% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GPHGCR4N
+- **Bilancio di fine esercizio 2025: contabilità esistenziale (perdite incluse) e piano di ripartenza dal 7 gennai** (~90% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GD11J5Q8
+- **Eater: 100 Essential Restaurant Recipes from the Authority on Where to Eat and Why It Matters** (~90% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1419765760
+- **Samii Ryan Women's Smiley Means Happiness Open Leg Sweatpants, Lavender, Medium** (~89% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GKQ7TXCL
+- **FP-4309103** (~89% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2WTFBTT
+- **The sleepy star that found its smile: The little star that discovered happiness in unexpected places** (~90% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GSQW3YCF
+- **FSE 1810TM Plate, 10-1/2" Dia., Lotus Shape, Break-Resistant, Dishwasher Safe, BPA Free, Melamine, Tenmoku, NS** (~90% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DTZGF6F9
+- **Princess Polly Karley Low Waist Mini Skirt White** (~89% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F259HBXV
+- **adidas Girls Volleyball Quickset Sleeveless Jersey, Team Royal Blue, Small** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DP2G9KHJ
+- **Samii Ryan Women's Around The World Open Leg Sweatpants, Navy, Medium** (~89% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GK57P73G
+- **KCC13964RL - Kleenex Premiere Kitchen Roll Paper Towel,White, Pack of 1** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B004I2F36C
+- **Li'l Woodzeez Travel Playset with Pig Figurine, 19-Piece Set, Travel Set 2** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07CQ4VNW5
+- **SPARTA 4040102 Meteor Nylon Basting Brush With Nylon Bristles, 2 Inches, White, (Pack of 12)** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B008QYOMZ6
+- **adidas Unisex-Adult Copa Gl League, Black/Lucid Red/White, 6.5** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F867P9XD
+- **Brush Research BC4M180Z49 FLEX-HONE®, 0.157" (4mm) Diameter, 180 Grit, Zirconia Alumina #1549, for Low Carbon ** (~87% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0C39LPJ9R
+- **London Times Women's Dresses Polished Sheath Dress with Bow Detail Career Office Event Occasion Guest of, Pain** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B088M5YHL3
+- **Amazon Essentials Women's Stretch Galloon Lace Lined Wired Deep Plunge Bra, Pack of 2, Black / White, 32DD** (~88% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F6CV95Y5
+- **CeCe Flutter Sleeve Embroidered Dress Classic Navy, X-Large** (~87% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GFXGSLZY
+- **Icon Sports Officially Licensed US Women's National Soccer Team Megan Rapinoe Game Day Shirt - Girls - WNT81GD** (~87% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DKRV5SV2
+- **Amazon Essentials Men's Relaxed-Fit Two-Tone Heavyweight Crewneck Pullover Sweater, Wool Blend, Dark Brown Mar** (~86% off, verified 2026-12-09 05:18 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FG9831GJ

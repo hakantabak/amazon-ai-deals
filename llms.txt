@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-09 19:10 UTC
+> Last Updated: 2026-12-10 08:25 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Folkart Acrylic Paint, Green, 2oz** (~97% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07C7PSM85
-- **Mutual 153 Pressure Sensitive Loop Fastening Tape Roll, 25 yds Length x 2" Width, Black** (~96% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00C1S8HD6
-- **22 x 17 x 12" Corrugated Boxes** (~97% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJMR98
-- **TRQ Front Left or Right Sway Bar Link** (~95% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
-- **Icon 14807 Spin Fitting, Patch, .75" Pilot x 1.375" OD, White** (~93% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09BZY6K33
-- **Smoking Is Not Cool!: Smoking is Unhealthy** (~92% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G4JCQS25
-- **NEEWER Zf L Plate, Retro L Shaped Bracket Handgrip Handle Grip Camera Accessories with Arca Type Quick Release** (~93% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G519HQN9
-- **Guest in Your Own Life: A Psychological Novel About Becoming Present in Your Own Life** (~87% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GPHGCR4N
-- **Bilancio di fine esercizio 2025: contabilità esistenziale (perdite incluse) e piano di ripartenza dal 7 gennai** (~82% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GD11J5Q8
-- **HCPCS Level II Professional Edition 2023 (HCPCS Level II (American Medical Assn))** (~90% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1640162283
-- **Nasty Gal Asymmetric Button Waistcoat** (~91% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV9C6PGT
-- **Hitachi 884671 Replacement Part for Trigger Np35A** (~91% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00OF0F4KM
-- **Legend Valve 311-187 2-1/2" X 4-1/2" BRASS NIPPLE Model Red Brass Nipples** (~88% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FLKPZ2VG
-- **Cardone 82-1391 New Power Window Lift Motor** (~87% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00H2J2O6U
-- **The sleepy star that found its smile: The little star that discovered happiness in unexpected places** (~67% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GSQW3YCF
-- **Princess Polly Karley Low Waist Mini Skirt White** (~86% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F259HBXV
-- **School Smart Sturdy Plastic Storage Tray, Multifunctional Design for Classroom, Home, and More, Letter Size, G** (~88% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B085KCTXQ7
-- **Ramy Brook Women's Ellie, Garden Mesh, L** (~88% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GXLD95MG
-- **Modernism and Public Reform in Late Imperial Russia: Rural Professionals and Self-Organization, 1905–30** (~89% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0230229476
-- **Rein - Turbo Oil Return LINE** (~88% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFSMNJ2P
-- **Word Order Change (Oxford Studies in Diachronic and Historical Linguistics)** (~85% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0198747306
-- **Misspap Premium Tailored Lurex Boucle Shaped Mini Dress** (~86% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G3CJGJT7
-- **Gentle Souls Citrus Light Blue Suede 7.5** (~87% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DSJWP7S5
-- **NYDJ Women's PULL ON SKINNY ANKLE JEAN WITH SIDE SLIT Pants, -optic white, 6** (~88% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07HG63GKZ
-- **Learned Helplessness, Welfare, and the Poverty Cycle (Current Controversies)** (~87% off, verified 2026-12-09 19:10 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1534503889
+- **Folkart Acrylic Paint, Green, 2oz** (~96% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07C7PSM85
+- **How Our Brain Works ?: Understanding Focus, Attention, Motivation, Stress, Burnout and the Hidden Power of the** (~97% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJDMY3CF
+- **Rare Earth Materials Economics: Market Dynamics, and Global Strategy** (~93% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWS4KL8J
+- **TRQ Front Left or Right Sway Bar Link** (~92% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
+- **Algebra and Trigonometry Enhanced With Graphing Utilities: Books a La Carte Edition** (~93% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134119584
+- **We Were Berliners: From Weimar to the Wall** (~90% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B006VK59I6
+- **Ultra Game Boys NBA Official Soft Air Mesh Teamster Basketball Shorts - Classic Fit, Milwaukee Bucks, Team Col** (~92% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1QG4SXD
+- **Trane Current Sensor Enclosed Split Ring Fixed .75-150AM SEN01260** (~91% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CK2SZCRW
+- **Randell HD LCH0307 Vice Action Latch, E3-41-17 (Aw)** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B014ZU7KW6
+- **Icon 14807 Spin Fitting, Patch, .75" Pilot x 1.375" OD, White** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09BZY6K33
+- **AJ Antunes- Roundup 7000822 Conversion Set for Vct-20** (~89% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01DV2GV06
+- **Waterloo Sparkling Water, Water Sparkling Lemon Italian Ice Single, 12 Fl Oz** (~90% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DVJ2XWB2
+- **Cycle-Run Man Cycling Bike Jersey Long Sleeve with 3 Rear Pockets- Moisture Wicking, Breathable, Quick Dry Bik** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D2KWHMD4
+- **NEEWER Zf L Plate, Retro L Shaped Bracket Handgrip Handle Grip Camera Accessories with Arca Type Quick Release** (~90% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G519HQN9
+- **Cavalry of the Clouds: Air War over Europe 1914-1918** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B006ZNED2W
+- **Cassandra Ruffle Mini Dress - Pale Pink S** (~89% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5X494YW
+- **Nasty Gal Studded Denim Shorts** (~89% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FLF45G9K
+- **Hitachi 884671 Replacement Part for Trigger Np35A** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00OF0F4KM
+- **The Bridge: How to Launch Your Career through a Legal Internship** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1632818108
+- **Bumble Bee Sandwich in Seconds Tuna Salad Pouch, 2.5 oz** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CNS653KV
+- **Nasty Gal Asymmetric Button Waistcoat** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV9C6PGT
+- **Princess Polly Sincar Boxer Shorts** (~87% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F25G799L
+- **Gentle Souls GAINEY NAVY SUEDE** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G7N7RHT1
+- **Dear Ghetto Mind: This is your red pill.** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1799195082
+- **La Croix, Water Sparkling Strawberry Peach Single, 12 Fl Oz** (~88% off, verified 2026-12-10 08:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07WCP3D4K

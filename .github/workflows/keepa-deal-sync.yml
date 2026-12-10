@@ -21,13 +21,21 @@ jobs:
           python-version: '3.11'
 
       - name: Bağımlılıkları Yükle
-        run: pip install requests
+        run: pip install -r requirements.txt
 
       - name: Keepa Radarını Çalıştır ve Nabstash'e İlet
         env:
           KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
           NABSTASH_WEBHOOK_SECRET: ${{ secrets.NABSTASH_WEBHOOK_SECRET }}
         run: python scripts/fetch_deals.py
+
+      - name: Kupon Kodlarını Tara ve Nabstash'e İlet
+        env:
+          NABSTASH_WEBHOOK_SECRET: ${{ secrets.NABSTASH_WEBHOOK_SECRET }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+        run: python scripts/fetch_coupons.py
+        continue-on-error: true  # Kupon tarama başarısız olursa Keepa akışını bozmasın
 
       - name: Radar Kayıtlarını Repoya İşle
         run: |

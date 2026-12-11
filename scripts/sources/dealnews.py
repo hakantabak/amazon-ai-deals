@@ -319,6 +319,7 @@ class DealNewsScraper(BaseScraper):
     def _resolve_asin_from_redirect(self, redirect_url: str) -> Optional[str]:
         """Follow a DealNews redirect URL to find the Amazon ASIN."""
         try:
+            self.logger.info(f"Resolving redirect: {redirect_url[:100]}")
             # Use HEAD request with allow_redirects to get final URL without
             # downloading the full page — saves bandwidth and is faster
             resp = self._session.head(
@@ -328,6 +329,7 @@ class DealNewsScraper(BaseScraper):
                 allow_redirects=True,
             )
             final_url = resp.url or ""
+            self.logger.info(f"HEAD redirect -> {final_url[:120]}")
             asins = self.extract_asins(final_url)
             if asins:
                 self.logger.info(f"Resolved ASIN {asins[0]} from redirect: {redirect_url[:80]}")
@@ -344,13 +346,15 @@ class DealNewsScraper(BaseScraper):
                 )
                 final_url2 = resp2.url or ""
                 resp2.close()
+                self.logger.info(f"GET redirect -> {final_url2[:120]}")
                 asins2 = self.extract_asins(final_url2)
                 if asins2:
                     self.logger.info(f"Resolved ASIN {asins2[0]} from GET redirect: {redirect_url[:80]}")
                     return asins2[0]
+                self.logger.info(f"No ASIN found in redirect chain for: {redirect_url[:80]}")
 
         except Exception as e:
-            self.logger.debug(f"Could not resolve redirect {redirect_url[:80]}: {e}")
+            self.logger.info(f"Could not resolve redirect {redirect_url[:80]}: {e}")
         return None
 
     def _extract_from_full_text(self, soup: BeautifulSoup) -> list[CouponDeal]:

@@ -1,37 +1,52 @@
 {
-  "last_run": "2026-12-10T21:48:19.364067+00:00",
-  "total_raw": 29,
-  "total_unique": 5,
-  "total_sending": 2,
+  "last_run": "2026-12-11T01:44:23.861445+00:00",
+  "total_raw": 41,
+  "total_unique": 7,
+  "total_sending": 3,
   "coupons": [
     {
-      "coupon_code": "BELOW",
+      "coupon_code": "APPLY",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/artclick.html?2,2217908,14730577",
-      "product_title": "2.5HP Under Desk Treadmill with Incline",
+      "source_url": "https://www.dealnews.com/lw/artclick.html?2,2217908,14730579",
+      "product_title": "140W 4-Port USB-C Fast Charger with 5ft Cable",
       "discount_type": "fixed",
-      "discount_value": "$25",
-      "original_price": 141.66,
-      "expires_at": "2027-01-01T00:00:00+00:00",
-      "discovered_at": "2026-12-10T21:48:19.163703+00:00",
+      "discount_value": "$33.99",
+      "original_price": 59.99,
+      "expires_at": "2026-12-17T00:00:00+00:00",
+      "discovered_at": "2026-12-11T01:44:08.183595+00:00",
       "confidence": 80,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "2.5HP Under Desk Treadmill with Incline $116.66 was $141.66 Amazon · Free shipping · Ends Jan 1 To get this deal, clip the coupon on the Amazon product page, then proceed to checkout and apply the coupon code below. Great for anyone trying to sneak more steps into a workday without leaving their desk, since the incline feature lets you adjust intensity without stopping the belt, and it's currently $25 off the list price. Apply coupon code \"RTY2345\" for a savings of $25. Buy Now"
+      "raw_text": "140W 4-Port USB-C Fast Charger with 5ft Cable $34.19 was $59.99 Amazon · Free shipping · Ends Dec 17 To get this deal, clip the coupon on the Amazon product page, then at checkout apply the coupon code below. Charging multiple devices at once without hunting for extra outlets is the main draw here, and with 140W spread across four ports, it's enough to handle a laptop and phones simultaneously; it's currently $34, down from the $60 regular price. Apply coupon code \"Y6O25D6A\" for a savings of $26"
     },
     {
-      "coupon_code": "POINT",
+      "coupon_code": "HOLIDAYS30",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22437699",
-      "product_title": "Buy Now at Amazon",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22486594",
+      "product_title": "Shop Now at Dell Refurbished Store",
+      "discount_type": "percentage",
+      "discount_value": "30%",
+      "original_price": 669.0,
+      "expires_at": "2027-01-01T00:00:00+00:00",
+      "discovered_at": "2026-12-11T01:44:08.195469+00:00",
+      "confidence": 80,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "New Dell Refurbished Store · Verified 1 hr ago Dell Refurbished Holiday Sale 30% off 1 item more The Dell Refurbished Holiday Sale offers 30% off one item with promo code \"HOLIDAYS30\". Exclusions apply. We've pictured the Dell Latitude 5340 i5-1345U Touch Laptop for $643.30 after the code ($276 off). Shipping is free, and all systems carry a 100-day Dell warranty. Offer ends January 1. Shop Now at Dell Refurbished Store Features Refurbished Dell laptops, desktops, workstations, and monitors Opti"
+    },
+    {
+      "coupon_code": "NEWS24",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22486652",
+      "product_title": "Buy Now at 32 Degrees",
       "discount_type": "fixed",
-      "discount_value": "$116",
-      "original_price": 300.0,
-      "discovered_at": "2026-12-10T21:48:19.171957+00:00",
+      "discount_value": "$26.00",
+      "original_price": 28.0,
+      "discovered_at": "2026-12-11T01:44:08.191381+00:00",
       "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Amazon · Verified 30 mins ago Magic Jimmy Spark AI 3D Printer $184 at checkout $300 free shipping more To see this price, add it to cart and proceed to checkout. Budget-friendly entry point for anyone wanting to try 3D printing without committing to a pricier setup, and at $184 it's $116 off the $300 list price. Buy Now at Amazon Features Fully enclosed child-safe printing chamber Ready to use with zero assembly required Access to 20,000+ printable toy models Fast 400mm/s printing with integrate"
+      "raw_text": "New 32 Degrees · Verified 20 mins ago 32 Degrees Unisex Thermal Comfort Crew Socks 4-Pack $9 $28 free shipping w/ $23.75 more At 32 Degrees, this 4-pack of unisex thermal crew socks is $9, down from $28. That works out to roughly $2 per pair. Promo code \"NEWS24\" gets free shipping on orders of $23.75 or more. This item is Final Sale. Buy Now at 32 Degrees Features 4 pairs of crew socks per pack 98% polyester, 2% spandex blend Fitted design w/ 4-way stretch Anti-pilling fabric Available in sizes "
     }
   ]
 }

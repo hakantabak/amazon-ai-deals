@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-10 21:48 UTC
+> Last Updated: 2026-12-11 01:43 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **How Our Brain Works ?: Understanding Focus, Attention, Motivation, Stress, Burnout and the Hidden Power of the** (~96% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJDMY3CF
-- **Folkart Acrylic Paint, Green, 2oz** (~94% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07C7PSM85
-- **A TIME TO GOVERN: Heroes of the Nation: A New Generation of Public Servants** (~92% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DNW9HVHN
-- **Rare Earth Materials Economics: Market Dynamics, and Global Strategy** (~91% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWS4KL8J
-- **TRQ Front Left or Right Sway Bar Link** (~87% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
-- **Algebra and Trigonometry Enhanced With Graphing Utilities: Books a La Carte Edition** (~89% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134119584
-- **THE SILENCE OF THE LOCH** (~89% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HM7FN8PP
-- **Puma Avant Trouser Women's Golf Shorts, Puma Black, XXL** (~88% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FHJ2S67L
-- **Ultra Game Boys NBA Official Soft Air Mesh Teamster Basketball Shorts - Classic Fit, Milwaukee Bucks, Team Col** (~88% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1QG4SXD
-- **Digital Addictions: Reclaiming Your Life from the Screen** (~89% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DR6XMR34
-- **Trane Current Sensor Enclosed Split Ring Fixed .75-150AM SEN01260** (~87% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CK2SZCRW
-- **Cycle-Run Man Cycling Bike Jersey Long Sleeve with 3 Rear Pockets- Moisture Wicking, Breathable, Quick Dry Bik** (~84% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D2KWHMD4
-- **Petal & Pup Women's Sutton Top, White** (~85% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D2S6RQZQ
-- **The Drop Women's Black Polka Dot Off Shoulder Maxi Dress by @glencyfeliz, XS** (~87% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CGZLXK8L
-- **Dorman 1630403 Front Passenger Side Turn Signal / Parking Light Assembly** (~88% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00JW23VRQ
-- **FP-4498559 FRONT COVER HOUSING KIT** (~79% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2PNRCHL
-- **Understanding Migration and its Complex Factors** (~80% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DRJ32HXS
-- **Shimmering Cowgirl Blossom Canvas Print Pink Wall Decor by Art Remedy, Black Frame, 20 x 30** (~87% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G8T64TGY
-- **AJ Antunes- Roundup 7000822 Conversion Set for Vct-20** (~84% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01DV2GV06
-- **Waterloo Sparkling Water, Water Sparkling Lemon Italian Ice Single, 12 Fl Oz** (~87% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DVJ2XWB2
-- **137 LIÇÕES SOBRE DINHEIRO (Portuguese Edition)** (~82% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GQ319DDS
-- **Valterra (RF850 1/4" MPT x 3/8" Barb Coupler** (~85% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0006MTRFG
-- **Ashley Productions ASH10803 Reading Guide Strip, 1.5" Wide, 8.5" Length, 0.05" Height, Pink** (~85% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01J32QC3E
-- **Cassandra Ruffle Mini Dress - Pale Pink S** (~85% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5X494YW
-- **Amazon Essentials Men's Slim Fit 5 Pocket Commuter Pants, Charcoal, 40W x 34L** (~86% off, verified 2026-12-10 21:48 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FW4N653H
+- **How Our Brain Works ?: Understanding Focus, Attention, Motivation, Stress, Burnout and the Hidden Power of the** (~95% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJDMY3CF
+- **Folkart Acrylic Paint, Green, 2oz** (~93% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07C7PSM85
+- **A TIME TO GOVERN: Heroes of the Nation: A New Generation of Public Servants** (~92% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DNW9HVHN
+- **The American Dream for Students of Color: Myths and Barriers to Educational Success** (~90% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1793610975
+- **Rare Earth Materials Economics: Market Dynamics, and Global Strategy** (~89% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWS4KL8J
+- **Digital Addictions: Reclaiming Your Life from the Screen** (~88% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DR6XMR34
+- **EPOS - Impact 1060T Headset - Stereo - Wireless - Bluetooth - ON-Ear - BINAURAL - CIRCUMAU** (~89% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D71GD3H9
+- **Trane Current Sensor Enclosed Split Ring Fixed .75-150AM SEN01260** (~85% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CK2SZCRW
+- **THE SILENCE OF THE LOCH** (~88% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HM7FN8PP
+- **Puma Avant Trouser Women's Golf Shorts, Puma Black, XXL** (~88% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FHJ2S67L
+- **Mud Pie Kids Christmas White Poplin Tartan Bow Bubble** (~87% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FG59DPWH
+- **Petal & Pup Women's Sutton Top, White** (~83% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D2S6RQZQ
+- **Algebra and Trigonometry Enhanced With Graphing Utilities: Books a La Carte Edition** (~88% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134119584
+- **The Drop Women's Black Polka Dot Off Shoulder Maxi Dress by @glencyfeliz, XS** (~86% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CGZLXK8L
+- **Golden Tranquility Abstract Pair 2 Panel Set Canvas Print Wall Art by Art Remedy, Silver Frame, 36 x 54** (~88% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G13M6S4Q
+- **Derek Lam 10 Crosby Persis POPLIN Yoked Waist Bubble Skirt, White, 10** (~88% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GVGRXQ2C
+- **TRQ Front Left or Right Sway Bar Link** (~84% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
+- **The Last latter of the Love** (~87% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJCS8K4C
+- **Shimmering Cowgirl Blossom Canvas Print Pink Wall Decor by Art Remedy, Black Frame, 20 x 30** (~86% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G8T64TGY
+- **AJ Antunes- Roundup 7000822 Conversion Set for Vct-20** (~82% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01DV2GV06
+- **137 LIÇÕES SOBRE DINHEIRO (Portuguese Edition)** (~80% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GQ319DDS
+- **Valterra (RF850 1/4" MPT x 3/8" Barb Coupler** (~84% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0006MTRFG
+- **Dorman 1630403 Front Passenger Side Turn Signal / Parking Light Assembly** (~87% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00JW23VRQ
+- **Ultra Game Boys NBA Official Soft Air Mesh Teamster Basketball Shorts - Classic Fit, Milwaukee Bucks, Team Col** (~86% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1QG4SXD
+- **Cassandra Ruffle Mini Dress - Pale Pink S** (~84% off, verified 2026-12-11 01:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5X494YW

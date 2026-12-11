@@ -5,7 +5,7 @@
     "discount_percent": 94,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0BHZXQMV5",
@@ -13,23 +13,7 @@
     "discount_percent": 92,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
-  },
-  {
-    "asin": "B07PW2J575",
-    "title": "SMARTLINER Custom Fit Floor Mats 2nd Row Liner for 2005-2011 Toyota Tacoma",
-    "discount_percent": 92,
-    "has_coupon_hint": false,
-    "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
-  },
-  {
-    "asin": "B07C7PSM85",
-    "title": "Folkart Acrylic Paint, Green, 2oz",
-    "discount_percent": 90,
-    "has_coupon_hint": false,
-    "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0FF59MM2Z",
@@ -37,7 +21,7 @@
     "discount_percent": 91,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0DNW9HVHN",
@@ -45,7 +29,7 @@
     "discount_percent": 91,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0FF5CFP25",
@@ -53,7 +37,15 @@
     "discount_percent": 91,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
+  },
+  {
+    "asin": "B0CQ5G1FLR",
+    "title": "AT-A-GLANCE Planner 2024-2025 Academic, Daily Appointment Book, 5\" x 8\", Small, Flexible Cover, Quarter-Hourly",
+    "discount_percent": 91,
+    "has_coupon_hint": false,
+    "amazon_badge": null,
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "1793610975",
@@ -61,15 +53,31 @@
     "discount_percent": 89,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
+  },
+  {
+    "asin": "B07C7PSM85",
+    "title": "Folkart Acrylic Paint, Green, 2oz",
+    "discount_percent": 90,
+    "has_coupon_hint": false,
+    "amazon_badge": null,
+    "detected_at": "2026-12-11 06:48 UTC"
+  },
+  {
+    "asin": "B0FF5FNRS5",
+    "title": "Amazon Essentials Men's Modern Oversized-Fit Denim Button-Down Shirt, Button Front, Ecru, Medium",
+    "discount_percent": 89,
+    "has_coupon_hint": false,
+    "amazon_badge": null,
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0DR6XMR34",
     "title": "Digital Addictions: Reclaiming Your Life from the Screen",
-    "discount_percent": 87,
+    "discount_percent": 86,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0F1C77BTQ",
@@ -77,7 +85,7 @@
     "discount_percent": 89,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0FWS4KL8J",
@@ -85,15 +93,7 @@
     "discount_percent": 87,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
-  },
-  {
-    "asin": "B0GSCPVZLR",
-    "title": "Libby Floral Short Sleeve Collared Button Down Blouse",
-    "discount_percent": 88,
-    "has_coupon_hint": false,
-    "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0CK2SZCRW",
@@ -101,7 +101,7 @@
     "discount_percent": 82,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0GD6CRVY9",
@@ -109,7 +109,15 @@
     "discount_percent": 87,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
+  },
+  {
+    "asin": "B0GSCPVZLR",
+    "title": "Libby Floral Short Sleeve Collared Button Down Blouse",
+    "discount_percent": 88,
+    "has_coupon_hint": false,
+    "amazon_badge": null,
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0D2S6RQZQ",
@@ -117,7 +125,7 @@
     "discount_percent": 81,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0HSK3144W",
@@ -125,7 +133,7 @@
     "discount_percent": 88,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0CGZLXK8L",
@@ -133,23 +141,23 @@
     "discount_percent": 84,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0DXM2M7RQ",
     "title": "AMIGO Washington Huskies Sierra Polo Shirt Team Color",
-    "discount_percent": 88,
+    "discount_percent": 87,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0HM7FN8PP",
     "title": "THE SILENCE OF THE LOCH",
-    "discount_percent": 87,
+    "discount_percent": 86,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0HJCS8K4C",
@@ -157,7 +165,7 @@
     "discount_percent": 86,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0G8T64TGY",
@@ -165,15 +173,15 @@
     "discount_percent": 85,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B01DV2GV06",
     "title": "AJ Antunes- Roundup 7000822 Conversion Set for Vct-20",
-    "discount_percent": 79,
+    "discount_percent": 78,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0G13M6S4Q",
@@ -181,7 +189,7 @@
     "discount_percent": 87,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0GLK1B9NY",
@@ -189,7 +197,7 @@
     "discount_percent": 86,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0G5X494YW",
@@ -197,15 +205,15 @@
     "discount_percent": 81,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B002VA5SSQ",
     "title": "SP Bel-Art Polyethylene 90-130 Micron Fritware Immersion Filters; 40mm Diameter (Pack of 2) (F13670-0000) Made",
-    "discount_percent": 86,
+    "discount_percent": 85,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "9176990788",
@@ -213,7 +221,7 @@
     "discount_percent": 82,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "B0FG59DPWH",
@@ -221,22 +229,14 @@
     "discount_percent": 86,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   },
   {
     "asin": "1017774978",
     "title": "Dictionnaire Des Rimes... (French Edition)",
-    "discount_percent": 84,
+    "discount_percent": 83,
     "has_coupon_hint": false,
     "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
-  },
-  {
-    "asin": "B00551TAD2",
-    "title": "Omix-Ada | 17439.12 | Engine Oil Pump Gasket, AMC V8 | OE Reference: 3226241 | Fits 1972-1979 Jeep CJ",
-    "discount_percent": 85,
-    "has_coupon_hint": false,
-    "amazon_badge": null,
-    "detected_at": "2026-12-11 06:16 UTC"
+    "detected_at": "2026-12-11 06:48 UTC"
   }
 ]

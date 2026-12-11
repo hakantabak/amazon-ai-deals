@@ -1,22 +1,22 @@
 {
-  "last_run": "2026-12-11T06:17:18.637451+00:00",
+  "last_run": "2026-12-11T06:48:31.700629+00:00",
   "total_raw": 33,
   "total_unique": 7,
   "total_sending": 1,
   "coupons": [
     {
-      "coupon_code": "YVK68K8BFRRC",
+      "coupon_code": "SYSTEM",
       "source": "dealnews",
       "source_url": "https://www.dealnews.com/lw/click.html?20,2,22477381",
       "product_title": "Buy Now at Zupapa",
       "discount_type": "fixed",
       "discount_value": "$900",
       "original_price": 900.0,
-      "discovered_at": "2026-12-11T06:17:18.168350+00:00",
+      "discovered_at": "2026-12-11T06:48:30.872763+00:00",
       "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Zupapa · Verified 7 hrs ago Zupapa Rectangular Gymnastics Trampoline $900 $1,800 free shipping more Built for families wanting a backyard trampoline with the extra bounce control a rectangular shape provides over round models, which is typical for serious gymnastics or cheer practice at home. It's $900 off the $1,800 list price, a 50% discount. Apply coupon code \"YVK68K8BFRRC\" for a savings of $900. Buy Now at Zupapa Features 12ft by 6ft rectangular jumping surface Heavy-duty rust-resistant galv"
+      "raw_text": "Zupapa · Verified 8 hrs ago Zupapa Rectangular Gymnastics Trampoline $900 $1,800 free shipping more Built for families wanting a backyard trampoline with the extra bounce control a rectangular shape provides over round models, which is typical for serious gymnastics or cheer practice at home. It's $900 off the $1,800 list price, a 50% discount. Apply coupon code \"YVK68K8BFRRC\" for a savings of $900. Buy Now at Zupapa Features 12ft by 6ft rectangular jumping surface Heavy-duty rust-resistant galv"
     }
   ]
 }

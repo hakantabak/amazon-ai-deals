@@ -1,18 +1,19 @@
 {
   "sent_keys": [
-    "Y6O25D6A:no-asin",
-    "NEWS24:no-asin",
-    "42URPM53K4:no-asin",
-    "TSLUSTECH1:no-asin",
-    "GY0MO1FM:no-asin",
-    "HOLIDAYS30:no-asin",
-    "APPLY:no-asin",
-    "MUCAR1DN:no-asin",
-    "POINT:no-asin",
     "RTY2345:no-asin",
+    "Y6O25D6A:no-asin",
     "BELOW:no-asin",
-    "YVK68K8BFRRC:no-asin"
+    "NEWS24:no-asin",
+    "TSLUSTECH1:no-asin",
+    "42URPM53K4:no-asin",
+    "MUCAR1DN:no-asin",
+    "APPLY:no-asin",
+    "HOLIDAYS30:no-asin",
+    "YVK68K8BFRRC:no-asin",
+    "GY0MO1FM:no-asin",
+    "POINT:no-asin",
+    "SYSTEM:no-asin"
   ],
-  "last_run": "2026-12-11T06:17:21.782054+00:00",
+  "last_run": "2026-12-11T06:48:34.265174+00:00",
   "last_count": 1
 }

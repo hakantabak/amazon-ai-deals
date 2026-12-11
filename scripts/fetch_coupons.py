@@ -127,6 +127,11 @@ def filter_and_rank(
         # Create a unique key for dedup against previously sent
         key = f"{c.coupon_code}:{c.asin or 'no-asin'}"
         if key in already_sent:
+            # Zaten aynı ASIN ile gönderilmiş → atla
+            continue
+        # Daha önce ASIN'siz gönderildiyse ama şimdi ASIN bulunduysa → tekrar gönder (güncelleme)
+        key_no_asin = f"{c.coupon_code}:no-asin"
+        if not c.asin and key_no_asin in already_sent:
             logging.debug(f"Skipping already-sent coupon: {key}")
             continue
 

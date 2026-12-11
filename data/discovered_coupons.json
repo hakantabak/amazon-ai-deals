@@ -1,7 +1,68 @@
 {
-  "last_run": "2026-12-11T08:40:41.493570+00:00",
-  "total_raw": 33,
-  "total_unique": 8,
-  "total_sending": 0,
-  "coupons": []
+  "last_run": "2026-12-11T17:17:29.948255+00:00",
+  "total_raw": 41,
+  "total_unique": 9,
+  "total_sending": 4,
+  "coupons": [
+    {
+      "coupon_code": "REQUIRED",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22489527",
+      "product_title": "Shop Now at Macy's",
+      "discount_type": "percentage",
+      "discount_value": "50%",
+      "original_price": 69.0,
+      "expires_at": "2026-12-13T00:00:00+00:00",
+      "discovered_at": "2026-12-11T17:17:26.636065+00:00",
+      "confidence": 80,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "New Macy's · Verified 53 mins ago Macy's One Day Beauty Sale Up to 50% off free shipping w/ $39 more Macy's has up to 50% off beauty in its limited-time specials, with brands like Dior, Clinique, Estée Lauder, MAC, and Yves Saint Laurent in the mix. This is a rare discount for name brand and luxury beauty with no coupon code required (which often just take 15% or 20% off). The picks span lipsticks, skincare sets, and fragrance gift sets, including a Clinique 6-piece Great Skin Everywhere skincar"
+    },
+    {
+      "coupon_code": "FLASH50SALE",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22489523",
+      "product_title": "Buy Now at eBay",
+      "discount_type": "percentage",
+      "discount_value": "60%",
+      "original_price": 150.0,
+      "expires_at": "2026-12-13T00:00:00+00:00",
+      "discovered_at": "2026-12-11T17:17:27.315598+00:00",
+      "confidence": 80,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "New eBay · Verified 7 mins ago adidas Men's Adizero EVO SL Shoes $60 $150 free shipping more At eBay, use promo code \"FLASH50SALE\" to get the adidas Men's Adizero EVO SL Shoes for $60. It's the best deal we've seen for these shoes. Shipping is free. Deal ends December 13. Buy Now at eBay"
+    },
+    {
+      "coupon_code": "USAFF58",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22489519",
+      "product_title": "Buy Now at AliExpress",
+      "discount_type": "fixed",
+      "discount_value": "$398.00",
+      "original_price": 399.0,
+      "expires_at": "2026-12-13T00:00:00+00:00",
+      "discovered_at": "2026-12-11T17:17:28.021370+00:00",
+      "confidence": 80,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "New AliExpress · Verified 1 hr ago Qlife Spark D1 1,500W Fat Tire Electric Mountain Bike $399 $1,109 free shipping more This Qlife Spark D1 electric mountain bike is $399 with promo code \"USAFF58\", and is $87 less than Walmart charges. It has a 1500W peak motor, a 48V 13Ah battery, 16\" fat tires, and full suspension. It ships free from a U.S. warehouse. The coupon code expires December 13. Buy Now at AliExpress Features 1500W peak motor 48V 13Ah battery 16\" fat tires Full suspension Adult-size e"
+    },
+    {
+      "coupon_code": "EXPIRES",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22489517",
+      "product_title": "Buy Now at AliExpress",
+      "discount_type": "fixed",
+      "discount_value": "$428.00",
+      "original_price": 521.0,
+      "expires_at": "2026-12-13T00:00:00+00:00",
+      "discovered_at": "2026-12-11T17:17:28.697028+00:00",
+      "confidence": 80,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "New AliExpress · Verified 1 hr ago SucceBuy Electric Winch w/ 80-Foot Synthetic Rope & Wireless/Wired Remote $192 $521 free shipping more With promo code \"USAFF30\", this SucceBuy electric winch is $192, and the lowest price we could find by $93. It's rated for 13,500-lbs. and comes with 80-feet of synthetic rope plus wireless and wired remotes. It ships free from the U.S. The coupon code expires December 13. Buy Now at AliExpress Features 13,500-lb. pulling capacity 80-ft synthetic rope Includes"
+    }
+  ]
 }

@@ -276,6 +276,7 @@ class DealNewsScraper(BaseScraper):
         """Extract source URL and try to find ASIN."""
         source_url = None
         asin = None
+        redirect_url = None
 
         # Get the primary link from the card
         links = card.find_all("a", href=True)
@@ -284,6 +285,7 @@ class DealNewsScraper(BaseScraper):
             if "dealnews.com" in href or href.startswith("/"):
                 if "artclick" in href or "/lw/" in href:
                     source_url = href if href.startswith("http") else f"https://www.dealnews.com{href}"
+                    redirect_url = source_url
                     break
 
         if not source_url:
@@ -294,7 +296,7 @@ class DealNewsScraper(BaseScraper):
                     source_url = href if href.startswith("http") else f"https://www.dealnews.com{href}"
                     break
 
-        # Try to extract ASIN from any Amazon URLs in the card
+        # Try to extract ASIN from any Amazon URLs in the card text
         asins = self.extract_asins(text)
         if asins:
             asin = asins[0]
@@ -307,7 +309,49 @@ class DealNewsScraper(BaseScraper):
                     asin = link_asins[0]
                     break
 
+        # If no ASIN found and we have a DealNews redirect URL, follow it
+        # to discover the Amazon destination URL and extract ASIN from there
+        if not asin and redirect_url:
+            asin = self._resolve_asin_from_redirect(redirect_url)
+
         return source_url, asin
+
+    def _resolve_asin_from_redirect(self, redirect_url: str) -> Optional[str]:
+        """Follow a DealNews redirect URL to find the Amazon ASIN."""
+        try:
+            # Use HEAD request with allow_redirects to get final URL without
+            # downloading the full page — saves bandwidth and is faster
+            resp = self._session.head(
+                redirect_url,
+                headers=self._get_headers(),
+                timeout=10,
+                allow_redirects=True,
+            )
+            final_url = resp.url or ""
+            asins = self.extract_asins(final_url)
+            if asins:
+                self.logger.info(f"Resolved ASIN {asins[0]} from redirect: {redirect_url[:80]}")
+                return asins[0]
+
+            # Sometimes HEAD doesn't redirect fully; try GET with stream
+            if "amazon.com" not in final_url:
+                resp2 = self._session.get(
+                    redirect_url,
+                    headers=self._get_headers(),
+                    timeout=10,
+                    allow_redirects=True,
+                    stream=True,  # don't download body
+                )
+                final_url2 = resp2.url or ""
+                resp2.close()
+                asins2 = self.extract_asins(final_url2)
+                if asins2:
+                    self.logger.info(f"Resolved ASIN {asins2[0]} from GET redirect: {redirect_url[:80]}")
+                    return asins2[0]
+
+        except Exception as e:
+            self.logger.debug(f"Could not resolve redirect {redirect_url[:80]}: {e}")
+        return None
 
     def _extract_from_full_text(self, soup: BeautifulSoup) -> list[CouponDeal]:
         """Fallback: extract codes from the full page text."""

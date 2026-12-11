@@ -148,6 +148,9 @@ class SlickdealsScraper(BaseScraper):
 
                 asins = self.extract_asins(combined_text)
                 asin = asins[0] if asins else None
+                # If no ASIN in text, try following the deal link redirect
+                if not asin and link_text:
+                    asin = self._resolve_asin_from_url(link_text)
                 expires = self._extract_expiry(combined_text)
 
                 for code in codes:
@@ -218,6 +221,9 @@ class SlickdealsScraper(BaseScraper):
             asins = self.extract_asins(text)
             asin = asins[0] if asins else None
             source_url = self._extract_deal_link(item)
+            # If no ASIN in text, try following the deal link redirect
+            if not asin and source_url:
+                asin = self._resolve_asin_from_url(source_url)
             upvotes = self._extract_upvotes(item)
             expires = self._extract_expiry(text)
 
@@ -281,8 +287,11 @@ class SlickdealsScraper(BaseScraper):
         title = self._extract_deal_title(card)
         asins = self.extract_asins(text)
         asin = asins[0] if asins else None
-        expires = self._extract_expiry(text)
         source_url = self._extract_deal_link(card) or self.COUPON_PAGE_URL
+        # If no ASIN in text, try following the deal link redirect
+        if not asin and source_url and source_url != self.COUPON_PAGE_URL:
+            asin = self._resolve_asin_from_url(source_url)
+        expires = self._extract_expiry(text)
 
         # Look for discount info
         discount_type, discount_value = self._extract_discount(text)
@@ -386,6 +395,43 @@ class SlickdealsScraper(BaseScraper):
                     return f"https://slickdeals.net{href}"
                 if href.startswith("http"):
                     return href
+        return None
+
+    def _resolve_asin_from_url(self, url: str) -> Optional[str]:
+        """Follow a redirect URL to find the Amazon ASIN."""
+        if not url:
+            return None
+        try:
+            resp = self._session.head(
+                url,
+                headers=self._get_headers(),
+                timeout=10,
+                allow_redirects=True,
+            )
+            final_url = resp.url or ""
+            asins = self.extract_asins(final_url)
+            if asins:
+                self.logger.info(f"Resolved ASIN {asins[0]} from redirect: {url[:80]}")
+                return asins[0]
+
+            # HEAD might not fully redirect; try GET with stream
+            if "amazon.com" not in final_url:
+                resp2 = self._session.get(
+                    url,
+                    headers=self._get_headers(),
+                    timeout=10,
+                    allow_redirects=True,
+                    stream=True,
+                )
+                final_url2 = resp2.url or ""
+                resp2.close()
+                asins2 = self.extract_asins(final_url2)
+                if asins2:
+                    self.logger.info(f"Resolved ASIN {asins2[0]} from GET redirect: {url[:80]}")
+                    return asins2[0]
+
+        except Exception as e:
+            self.logger.debug(f"Could not resolve redirect {url[:80]}: {e}")
         return None
 
     def _extract_upvotes(self, elem: Tag) -> int:

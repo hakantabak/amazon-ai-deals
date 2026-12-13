@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-12 08:53 UTC
+> Last Updated: 2026-12-13 00:41 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Hammermill Green Cardstock, 110 lb, 8.5 x 11 Colored Cardstock - Thick Card Stock, Made in the USA, 168330C, 3** (~98% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08DD9ZM9X
-- **How to manage OCD in Kids: “A Parent’s Guide with Calming Tools, Fear-Ladder Worksheets, and Fun Activities to** (~94% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HP7S41JN
-- **Silver - From Coin to Chip** (~93% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWBHV232
-- **Mindpreneur Cohort Entrepreneurship Skill Accelerator: Learner Workbook CoHort 2027** (~92% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HL1ZF125
-- **Amazon Basics Impact Protection Work Gloves - Cut Level A2, ANSI Level 4 Abrasion, Touchscreen Compatible, 15G** (~92% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CTZTCTYT
-- **ELEGÍA PARA UN OMBLIGO QUE SE PARECE A VENUS: POEMAS (Spanish Edition)** (~90% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09CRTSST1
-- **Shachihata Xstamper Classix Self-Inked Automatic Number Stamp (XST40240)** (~90% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00BX9U688
-- **CLEVELAND Sq. End Mill,Double End,Carb,1/8" C60172** (~86% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07GZ5J13L
-- **Bong AirPro W 1 12209 Air-Padded Envelopes Kraft Paper 80 g/m² Self Adhesive with Covering Strips 200 Items Po** (~90% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B004VW6O5I
-- **Silver Jeans Co. Women's Be Easy High Rise Wide Leg Crop Jeans, Light Wash, 29W x 26L** (~88% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GFPCFS3R
-- **Ungarn und seine Bodenschätze (German Edition)** (~89% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3743328852
-- **My First ABC Coloring Book: A–Z Letter Practice with Familiar Words and Fun Pictures to Color** (~87% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HSX3DYNH
-- **Caplugs BN126 Black Neoprene Plugs, 1.625" to 1.969" Plug W x 1" H, 50/Bag** (~81% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09MZLCQFD
-- **Hatco 05-08-006 Stainless Steel Pin Spring Self-Locking 1/8X3/4** (~88% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01FNRXK38
-- **Loss and Cultural Remains in Performance: The Ghosts of the Franklin Expedition (Palgrave Studies in Theatre a** (~89% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0230340326
-- **California Costumes Baby Girls' Owlette Costume 18 Months Multi** (~87% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00CAA2H9U
-- **Disguise Ghostbusters Engineering Costume, Official Ghostbusters Frozen Empire Halloween Costume Jumpsuit, Siz** (~86% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CHTSG66F
-- **Midline Valve NQT106-5 PEX Manifold 1/2 in. for Radiant Heating System; with Valves, Vents, Gauges, and Mounti** (~87% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08L5SJN2M
-- **Descendants Uliana Costume, Official Disney Descendants The Rise of Red Costume Dress, Wig not Included, Child** (~87% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CKWJQ4RS
-- **California Costumes, Playful Pirate, Women's size Large** (~88% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CFD6KZH2
-- **prAna Women's Cantine Dress, Grey Blue Wicker, X-Large** (~84% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B096LXPN91
-- **Dappled Wicks Under the Elf Ledge** (~88% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805637010
-- **California Costumes Girls Cute Cop Costume Medium Navy** (~87% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0719KNFPS
-- **California Costumes Dinosaur Train Buddy, Toddler Costume Medium (3-4)** (~87% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B003Y2YJIA
-- **MARVEL The Thing Official Youth Halloween Costume - Premium Quality Padded Jumpsuit with Plastic Mask and Padd** (~85% off, verified 2026-12-12 08:53 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DK7VLNQ9
+- **[Old Version] TurboTax Premier 2022 Tax Software, Federal and State Tax Return [PC/MAC Disc]** (~95% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BGQLZD65
+- **Sonography: Introduction to Normal Structure and Function (Surgical Pathology: A Case Based Approach to Diagno** (~94% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0443278296
+- **Hammermill Green Cardstock, 110 lb, 8.5 x 11 Colored Cardstock - Thick Card Stock, Made in the USA, 168330C, 3** (~93% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08DD9ZM9X
+- **Our NHS: A History of Britain's Best Loved Institution** (~91% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0300268270
+- **Coaching Executive Leaders in Human Systems Architecture™: The HWH® Practitioner Workbook & Facilitation Field** (~91% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H6RVNYTJ
+- **Legend Valve 352-238C 3" X 1-1/2" GALV. RED. TEE Model PR Galv. Reducing Tee** (~90% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FLL8YBSL
+- **Fundamentals of Anatomy & Physiology** (~90% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321909070
+- **Silver - From Coin to Chip** (~90% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWBHV232
+- **SAFAVIEH Easy Care Washable Runner Rug 2'3"x6', Ivory & Beige ECR216A** (~89% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HLBJT8ZV
+- **TRQ Fuel Injector** (~88% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BQNDBZH6
+- **Ungarn und seine Bodenschätze (German Edition)** (~83% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3743328852
+- **How to manage OCD in Kids: “A Parent’s Guide with Calming Tools, Fear-Ladder Worksheets, and Fun Activities to** (~87% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HP7S41JN
+- **Rubies Candy Cane Elf Princess Costume Dress for Kids, Girl's Small** (~87% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B071D4DT56
+- **3M™ Pinion M&F 05316** (~88% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G46639W5
+- **Legend Valve 311-227 4" X 4-1/2" BRASS NIPPLE Model Red Brass Nipples** (~88% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FLLFTNMV
+- **Dappled Wicks Under the Elf Ledge** (~82% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805637010
+- **Loss and Cultural Remains in Performance: The Ghosts of the Franklin Expedition (Palgrave Studies in Theatre a** (~84% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0230340326
+- **Maaji Amber Brown Rewind Triangle Bikini Top, Reversible, Adjustable, Large** (~81% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CRGQ3L6R
+- **The Teachings of the Veiled Master** (~86% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HRCMYWXR
+- **Amazon Essentials Women's Active Total Train Gym Workout Leggings, Navy, X-Small** (~86% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F79XVQFX
+- **Mindpreneur Cohort Entrepreneurship Skill Accelerator: Learner Workbook CoHort 2027** (~82% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HL1ZF125
+- **Fun World Women's Pirate Queen Adult Costume, Multi, M/L Size 10-14** (~86% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B072BGPYFY
+- **SmartSign “Stop - Sound Horn Proceed with Caution” Anti Slip Adhesive Reflective Octagonal Floor Sign | 17" x ** (~86% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08KSDF3RY
+- **Samii Ryan Women's Doraemon Gadgets Crewneck, Yellow, Large** (~84% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FRT1H1SX
+- **3M REAR BEARING 88801** (~80% off, verified 2026-12-13 00:41 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G45P57JY

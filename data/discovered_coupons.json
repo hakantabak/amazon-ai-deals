@@ -1,37 +1,23 @@
 {
-  "last_run": "2026-12-13T13:57:34.090070+00:00",
-  "total_raw": 33,
-  "total_unique": 7,
-  "total_sending": 2,
+  "last_run": "2026-12-14T10:19:25.071793+00:00",
+  "total_raw": 29,
+  "total_unique": 6,
+  "total_sending": 1,
   "coupons": [
     {
-      "coupon_code": "TENDEAL",
+      "coupon_code": "FINISH",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22497234",
-      "product_title": "Shop Now at Woot! An Amazon Company",
-      "discount_type": "percentage",
-      "discount_value": "81%",
-      "original_price": 269.0,
-      "expires_at": "2026-12-20T00:00:00+00:00",
-      "discovered_at": "2026-12-13T13:57:32.688034+00:00",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22500305",
+      "product_title": "Buy Now at Nike",
+      "discount_type": "fixed",
+      "discount_value": "$76.00",
+      "original_price": 125.0,
+      "expires_at": "2026-12-19T00:00:00+00:00",
+      "discovered_at": "2026-12-14T10:19:23.735801+00:00",
       "confidence": 80,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Popular Deal New Woot! An Amazon Company · Verified 2 hrs ago Popular Deal Milwaukee Tool Deals at Woot Up to 81% off + extra 10% off free shipping w/ Prime more Woot has Milwaukee cordless tools, batteries, and accessories on sale, with an extra 10% off using promo code \"TENDEAL\" through December 20. A two-pack of M18 REDLITHIUM XC 5.0Ah batteries is $114, down from $269. The sale also covers drills, impact wrenches, saws, and a string trimmer, plus drill bits and driver bits that start at $4. "
-    },
-    {
-      "coupon_code": "62BTQ7P5",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22486144",
-      "product_title": "Buy Now at Walmart",
-      "discount_type": "fixed",
-      "discount_value": "$675.55",
-      "original_price": 676.55,
-      "discovered_at": "2026-12-13T13:57:31.735361+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Popular Deal Walmart · Verified 2 mins ago Popular Deal Full Body Zero Gravity Shiatsu Recliner Electric Massage Chair $523 $1,200 free shipping more A full body massage chair makes sense for anyone dealing with regular back or muscle tension who wants that relief at home without scheduling appointments, and this one rings up at $523.44, which is $676.55 (56%) off the $1,199.99 list price. Apply coupon code \"62BTQ7P5\" for a savings of $676.55. Buy Now at Walmart"
+      "raw_text": "Popular Deal New Nike · Verified 55 mins ago Popular Deal Nike Men's Ava X Shoes $49 $125 free shipping w/ $50 more At Nike, use promo code \"FINISH\" to get these Nike Men's Ava X Shoes for $49. It's the best deal we've seen for these shoes. Shipping is free for Nike members on orders of $50 or more. Deal ends December 19. Buy Now at Nike"
     }
   ]
 }

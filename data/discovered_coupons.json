@@ -1,23 +1,22 @@
 {
-  "last_run": "2026-12-14T10:19:25.071793+00:00",
+  "last_run": "2026-12-14T21:47:18.155539+00:00",
   "total_raw": 29,
-  "total_unique": 6,
+  "total_unique": 5,
   "total_sending": 1,
   "coupons": [
     {
-      "coupon_code": "FINISH",
+      "coupon_code": "8H7V73D5",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22500305",
-      "product_title": "Buy Now at Nike",
-      "discount_type": "fixed",
-      "discount_value": "$76.00",
-      "original_price": 125.0,
-      "expires_at": "2026-12-19T00:00:00+00:00",
-      "discovered_at": "2026-12-14T10:19:23.735801+00:00",
-      "confidence": 80,
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22458876",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "percentage",
+      "discount_value": "50%",
+      "original_price": 70.0,
+      "discovered_at": "2026-12-14T21:47:16.903024+00:00",
+      "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Popular Deal New Nike · Verified 55 mins ago Popular Deal Nike Men's Ava X Shoes $49 $125 free shipping w/ $50 more At Nike, use promo code \"FINISH\" to get these Nike Men's Ava X Shoes for $49. It's the best deal we've seen for these shoes. Shipping is free for Nike members on orders of $50 or more. Deal ends December 19. Buy Now at Nike"
+      "raw_text": "Amazon · Verified 1 wk ago Billconch Biometric Handgun Safe $35 $70 free shipping more Fingerprint access gets you into this safe in about a second, which matters if you want a firearm secured but still reachable in an emergency. It's currently $35, a $35 cut from the $70 list price. Apply coupon code \"8H7V73D5\" to save. Buy Now at Amazon Features Access via fingerprint, PIN, App, and key One-second biometric fingerprint access Remote App control for access logs and settings Sturdy hard carbon s"
     }
   ]
 }

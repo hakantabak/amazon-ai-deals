@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-15 15:49 UTC
+> Last Updated: 2026-12-16 07:32 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **The gentle wind that sang good night: A soft wind that helps children fall asleep with lullabies** (~95% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GPWKX7GL
-- **The Timetable of Jesus Christ: How the Messiah saved the world in 62 ½ weeks (The Nanotheology Series)** (~92% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8299532825
-- **DETANRACNI: Book & Movie Script** (~91% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09KN7YDKJ
-- **Organizing Victory: The War Conferences 1941–1945** (~88% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00DRB8L0A
-- **The Ultimate Brain-Teasing Challenge** (~90% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DH1Z28S9
-- **Easy FIT Micro Short** (~89% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GD6BBT4M
-- **Teach Yourself 2d AUTOCAD** (~85% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BCYTKPM1
-- **Samsung Galaxy S25 Kindsuit Phone Case, Protective Cover, Stylish Design, Durable, Soft Inner Lining, US Versi** (~87% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DKZCJJMQ
-- **Medical-Surgical Nursing: Concepts for Interprofessional Collaborative Care, 2-Volume Set** (~88% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0323461581
-- **Splendid Women's Aubrey Sleeveless Tank Top, Rouge, M** (~87% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BN4SVV5V
-- **Derek Lam 10 Crosby Chase Sheer Cotton Lawn Sleeveless Yoked TOP, Marshmallow, XS** (~87% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H12ZCKN3
-- **As Amigas de Jesus: Mulheres comuns que escolheram permanecer à mesa com Ele (Portuguese Edition)** (~81% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=650239356X
-- **Mariah 17** (~85% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1520436483
-- **Hacus - Forklift FPE299431 Bulb - 12.80V 23.04W Hacus Aftermarket - New** (~83% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D8CQ3J3H
-- **Approximate Intelligence (v0.1) Why Perfect Solutions Eliminate the Future: A diagnostic framework for underst** (~84% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GJT9RLN4
-- **Simone Perele Women's SUBTILE HW Brief Midnight XL** (~86% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G1CSQWD5
-- **True & Co Soft Form Square-Neck Adjustable Plunge-Back Bra** (~85% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DXVV1QVF
-- **Sherman Replacement Part Compatible with Mitsubishi Galant Front Passenger Side Fender Assembly (Partslink Num** (~79% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B004GE64DS
-- **Mabis 12-265-021 MatchMates Combination Kit with a 3M Littmann Lightweight II S.E. Stethoscope and a Aneroid S** (~84% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B001CCGYA0
-- **Armani Exchange Men's Cozy Scrunch Bottom Jogger, Wind Chime, X-Small** (~83% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DMWSD3RZ
-- **He Heals the Brokenhearted: His Bride First™ – Male Edition | Module 2: Healing** (~69% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HJBB8WJ3
-- **Ansell AlphaTec 56-210 Protective Clothing - Size 55, White (Case of 1000)** (~84% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FMZWNRN1
-- **I Belong To Him: His Bride First™ – Male Edition | Module 1: Identity** (~80% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H3Z1FNKT
-- **Note on Mr. Piddington's Paper Called 'Fresh Light on the 'One-Horse Dawn' Experiment': A Reply to Sir Oliver ** (~74% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0543702979
-- **TRQ Ignition Coil Kit 7 Piece Valve Cover** (~79% off, verified 2026-12-15 15:49 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F1G8GB17
+- **STARS SHINE: Achieving The Best Outcomes in Life** (~96% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJVZ3H59
+- **The gentle wind that sang good night: A soft wind that helps children fall asleep with lullabies** (~93% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GPWKX7GL
+- **Jonny Cota Studio Women's Poet Long Sleeve Dress, Mustard, Medium** (~94% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08DD4VD9X
+- **NSI BS400T Dual Rated Mechanical Dual Range Lug, One-600-MCM-4 Two-250 MCM-1/0 Wire Range, 9/16" Mounting Hole** (~92% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00CTSP7BS
+- **Winco Black Flexible Plastic Pourer** (~93% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0015QXVK4
+- **Puma X Volition Solid Sleeveless Women's Golf Polo Shirt, White Glow, XXL** (~91% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FHC3B135
+- **Fiendish Faces: The Monster Art Of Ed Repka** (~92% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HLN3QP1F
+- **Adrianna Papell Womens Drop Waist Midi Dress, Navy/Ivory, 14** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FXNKSDK7
+- **Black Cups - 2 Oz - Plastic, Case Of 288, 24 Packs X 12 - For Parties, Catering & Everyday Use** (~91% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GT2947RY
+- **The Timetable of Jesus Christ: How the Messiah saved the world in 62 ½ weeks (The Nanotheology Series)** (~88% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8299532825
+- **Exploring Microsoft Office Access 2019 Comprehensive** (~90% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0135435811
+- **Contraceptive Technology** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1597080047
+- **FSE 1810TM Plate, 10-1/2" Dia., Lotus Shape, Break-Resistant, Dishwasher Safe, BPA Free, Melamine, Tenmoku, NS** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DTZGF6F9
+- **Public Administration: Power and Politics in the Fourth Branch of Government** (~90% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0195330692
+- **DETANRACNI: Book & Movie Script** (~87% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09KN7YDKJ
+- **NMC C541PB OSHA Sign, Legend "CAUTION - KEEP THIS AREA CLEAR AT ALL TIMES"** (~90% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00700Q3JK
+- **Encyclopaedia of Human Races All over the World** (~90% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8121200008
+- **Productivity, Efficiency and Economic Growth in China** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=134930025X
+- **Morgan and CO. Womens Junior's Sleveless Corset Prom Gown Dress, Hot Pink, 11 US** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CY3CCLKM
+- **The First West: Writing from the American Frontier 1776-1860** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0195141334
+- **Tire Mechanic's Resource Nylon Mount/Demount Head Only with Round Hole** (~87% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D1LRW4HT
+- **Clover Replacement Ink Cartridge for Canon PFI-102M 0897B001AA | Magenta** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08P2JHMZJ
+- **NMC GWFS25 EMERGENCY EXIT Sign** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B016649S6U
+- **Long Sleeve TIE Bow Front Cardigan** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GLB6T28Y
+- **Nostalgic Warehouse Egg & Dart Plate with Round Clear Crystal Door Knob** (~89% off, verified 2026-12-16 07:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00FI37EE4

@@ -1,23 +1,48 @@
 {
-  "last_run": "2026-12-17T06:21:48.886112+00:00",
-  "total_raw": 29,
-  "total_unique": 6,
-  "total_sending": 1,
+  "last_run": "2026-12-17T18:44:32.130938+00:00",
+  "total_raw": 42,
+  "total_unique": 10,
+  "total_sending": 3,
   "coupons": [
     {
-      "coupon_code": "VIPDEC2026SA",
+      "coupon_code": "PAINT160",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22509452",
-      "product_title": "Buy Now at eBay",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22512596",
+      "product_title": "Buy Now at HTVRONT",
       "discount_type": "fixed",
-      "discount_value": "$90.28",
-      "original_price": 174.0,
-      "expires_at": "2027-01-03T00:00:00+00:00",
-      "discovered_at": "2026-12-17T06:21:47.731764+00:00",
-      "confidence": 80,
+      "discount_value": "$166",
+      "original_price": 206.0,
+      "discovered_at": "2026-12-17T18:44:27.909807+00:00",
+      "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "New eBay · Verified 58 mins ago Open-Box Ultimea Poseidon D60 5.1 Soundbar $84 $174 free shipping more With promo code \"VIPDEC2026SAVE8\", the open-box Ultimea Poseidon D60 5.1 Soundbar drops to $83.72.  You'd pay at least $153 for a factory-sealed unit.  Shipping is free.  Deal ends January 3rd. Buy Now at eBay Features Dolby Atmos support 410W total power output 5.1 channel setup with 3 front channels, 2 surround speakers, and 1 subwoofer"
+      "raw_text": "Popular Deal HTVRONT · Verified 1 hr ago Popular Deal AI-Powered iPaint Machine Standard Kit $40 $206 $15 shipping more This suits anyone making custom apparel or decor who wants to design and print heat-transfer images without a separate computer, since the AI-powered iPaint handles the work directly from the machine, and it's currently $166 off the $206 list price. Apply coupon code \"PAINT160\" for a savings of $166. Shipping adds $15. Buy Now at HTVRONT Features AI-powered transformation of ph"
+    },
+    {
+      "coupon_code": "GO2ATT",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/features/amazon/promo-codes/",
+      "discount_type": "percentage",
+      "discount_value": "25%",
+      "discovered_at": "2026-12-17T18:44:30.505355+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Features Extra 25% off with no minimum, or 30% off orders of $50 or more, with promo code GO2ATT Officially licensed hats for NFL, MLB, NBA, NHL, soccer, and college teams Includes both clearance and sale-priced hats Code stacks with existing markdowns for savings of up to 86% off 365-day returns"
+    },
+    {
+      "coupon_code": "TAKE25OFF",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22512579",
+      "product_title": "Buy Now at Kohl's",
+      "discount_type": "fixed",
+      "discount_value": "$39.26",
+      "original_price": 49.0,
+      "discovered_at": "2026-12-17T18:44:30.760551+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "New Kohl's · Verified 1 hr ago Marvel Men's Doctor Doom Graphic T-Shirt $10 $15 free shipping w/ $49 more With promo code \"TAKE25OFF\", this Marvel Doctor Doom graphic tee drops to $9.74 at Kohl's, down from the $15 regular price. Shipping is free on orders of $49 or more. Buy Now at Kohl's"
     }
   ]
 }

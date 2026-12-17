@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-17 06:21 UTC
+> Last Updated: 2026-12-17 18:43 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Drawing Book For Kids** (~96% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09HNBHR1J
-- **24" x 18" x 14" Shipping Boxes, 32 ECT, Brown, 15/Bundle (241814)** (~96% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJOHBO
-- **Heart First Athlete Playbook** (~96% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1735482447
-- **My Charming Chaotic Mind: The Beginning and More...** (~94% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H12C8BZC
-- **Seafolly Women's DD Cup Bandeau One Piece Swimsuit** (~92% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CJ7F7G2R
-- **My Charming Chaotic Mind: What They Didn't Tell Me** (~91% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GZGHX7Q1
-- **SybronEndo 825-6450 K3 NiTi Endo File, 0.06 mm Taper, Orange Taper, #45 Tip Size, White Tip Color, Nickel-Tita** (~91% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B06XKZZQPT
-- **SybronEndo 825-2305 K3 NiTi Endo File, 0.02 mm Taper, Pink Taper, #30 Tip Size, Blue Tip Color, Nickel-Titaniu** (~91% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B06XP12P85
-- **Menopause - The Mindful Pause: Redefining Menopause Through Mental Hygiene, Science, and Self-Discovery** (~83% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G1KBNGNB
-- **16 Bars** (~90% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=179609949X
-- **Mestizo Modernity: Race, Technology, and the Body in Post-Revolutionary Mexico (Reframing Media, Technology, a** (~88% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1683400399
-- **The Sirens of the Hotel Louvre: An Actress, a Writer, and the Creative Life in the Silver Age of Chekhov (NIU ** (~85% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1501780417
-- **Nasty Gal Shell Trim Tailored Top Black** (~89% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9MRLMYR
-- **Derek Lam 10 Crosby Scottie Stretch Cotton Twill Belted Vest, Dusty Olive, L** (~89% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H12YSBDN
-- **SP Bel-Art ProCulture Plastic Pestles for Micro-Tube Homogenizer System; 0.5ml (Pack of 100) (F65000-9001)** (~86% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B015T1N510
-- **Encyclopaedia of Human Races All over the World** (~82% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=8121200008
-- **Rhyme of the Rainfall** (~88% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805673599
-- **Shareholder Primacy as an Untenable Corporate Norm (Annals of Corporate Governance)** (~86% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1638282889
-- **A Christmas Carol: Photo-Illustrated 22pt Large Print Edition** (~87% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DPFXB99K
-- **Ideas across Time** (~86% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0072882611
-- **Judicial Clerkships: Legal Methods in Motion** (~84% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1422477568
-- **International Issues in Animal Law: The Impact of International Environmental and Economic Law upon Animal Int** (~84% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1594607702
-- **Clover Replacement Ink Cartridge for Canon PFI-102M 0897B001AA | Magenta** (~81% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08P2JHMZJ
-- **The U.S. Experiment in Social Medicine: The Community Health Center Program, 1965–1986 (PITT SERIES IN POLICY ** (~86% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0822958031
-- **Winco Black Flexible Plastic Pourer** (~87% off, verified 2026-12-17 06:21 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0015QXVK4
+- **24" x 18" x 14" Shipping Boxes, 32 ECT, Brown, 15/Bundle (241814)** (~95% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000ZJOHBO
+- **TRQ Front Left or Right Sway Bar Link** (~94% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
+- **Drawing Book For Kids** (~95% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09HNBHR1J
+- **Heart First Athlete Playbook** (~94% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1735482447
+- **Pirate pets: Colour the crew. Find the treasure. Rule the seas!** (~92% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FNN5JSPY
+- **My Charming Chaotic Mind: The Beginning and More...** (~91% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H12C8BZC
+- **Nasty Gal Sequin Denim Mini Skirt** (~92% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9LF736X
+- **Neutral Luxe Abstracts 2 Panel Set Canvas Print Abstract Wall Art by Art Remedy, Silver Frame, 30 x 30** (~90% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G141WVKG
+- **Crown Automotive 4874373AB Idle Speed Motor** (~91% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00QXNIEOC
+- **HEAD Women’s Play Tech Tank Top – Sporty Performance Tennis Tank with Breathable Mesh Panels White** (~89% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFWV3NWV
+- **SybronEndo 825-6450 K3 NiTi Endo File, 0.06 mm Taper, Orange Taper, #45 Tip Size, White Tip Color, Nickel-Tita** (~88% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B06XKZZQPT
+- **SybronEndo 825-2305 K3 NiTi Endo File, 0.02 mm Taper, Pink Taper, #30 Tip Size, Blue Tip Color, Nickel-Titaniu** (~88% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B06XP12P85
+- **Seafolly Women's DD Cup Bandeau One Piece Swimsuit** (~89% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CJ7F7G2R
+- **A Song of Salvation** (~89% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BS8FCY2R
+- **My Charming Chaotic Mind: What They Didn't Tell Me** (~86% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GZGHX7Q1
+- **Rhyme of the Rainfall** (~84% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1805673599
+- **Shareholder Primacy as an Untenable Corporate Norm (Annals of Corporate Governance)** (~81% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1638282889
+- **16 Bars** (~87% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=179609949X
+- **Black Halo Women's Emilia Vneck Off Shoulder Dress, Sea, 12** (~88% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B01N2YRHXZ
+- **Premium Oil Filter: 20,000 Mile Engine Protetction with Wrench Off Nut: Compatible with Select 2021-2026 ISUZU** (~85% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H2K2ZP2R
+- **A Christmas Carol: Photo-Illustrated 22pt Large Print Edition** (~83% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DPFXB99K
+- **Puma X Volition Solid Sleeveless Women's Golf Polo Shirt, White Glow, XS** (~88% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FHC2ZBHK
+- **Princess Polly Sincar Boxer Shorts** (~86% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DHX1NWKC
+- **3M Lever Spring Pin, A0031** (~86% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B007UUEMTS
+- **GM Genuine Parts 86526165 Ceramic White Driver Side Instrument Panel Trim Pad** (~85% off, verified 2026-12-17 18:43 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GVGG6KFY

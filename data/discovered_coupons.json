@@ -1,50 +1,23 @@
 {
-  "last_run": "2026-12-16T18:29:22.285953+00:00",
-  "total_raw": 45,
-  "total_unique": 7,
-  "total_sending": 3,
+  "last_run": "2026-12-17T06:21:48.886112+00:00",
+  "total_raw": 29,
+  "total_unique": 6,
+  "total_sending": 1,
   "coupons": [
     {
-      "coupon_code": "COCACOLA",
+      "coupon_code": "VIPDEC2026SA",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22508772",
-      "product_title": "Shop Now at Fanatics",
-      "discount_type": "percentage",
-      "discount_value": "70%",
-      "original_price": 87.0,
-      "discovered_at": "2026-12-16T18:29:17.178641+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "New Ends Today Fanatics · Verified 13 mins ago NFL Holiday Flash Deals at Fanatics Up to 70% off $6.99 shipping more Fanatics has NFL gear up to 70% off with promo code \"COCACOLA\". The sale covers jerseys, sweatshirts, hats, t-shirts, and jackets, with men's, women's, kids', and baby styles. We've pictured the Patrick Mahomes Kansas City Chiefs Nike Vapor F.U.S.E. Limited Jersey for $87 (half off). Shipping starts at $7. Shop Now at Fanatics Features Official NFL jerseys, sweatshirts, hats, t-sh"
-    },
-    {
-      "coupon_code": "JGK15P2611",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22464779",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "percentage",
-      "discount_value": "52%",
-      "original_price": 50.0,
-      "discovered_at": "2026-12-16T18:29:19.412786+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Amazon · Verified 1 hr ago Jomgand K15 2500A Portable Car Battery Jump Starter $24 $50 free shipping w/ Prime more This handles engines up to 8.0L gas or 6.0L diesel without needing another car for a jump. At $24, that's roughly half off the $50 list price. Apply coupon code \"JGK15P2611\" for a savings of $25.97. Prime members get free shipping. Buy Now at Amazon Features 2500A peak current for gas and diesel engines 10 safety protections with spark-proof design Integrated 3.0A USB-A and Type-C p"
-    },
-    {
-      "coupon_code": "Z9IP16LX",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22508740",
-      "product_title": "Buy Now at Amazon",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22509452",
+      "product_title": "Buy Now at eBay",
       "discount_type": "fixed",
-      "discount_value": "$31",
-      "original_price": 450.0,
-      "discovered_at": "2026-12-16T18:29:21.203709+00:00",
-      "confidence": 75,
+      "discount_value": "$90.28",
+      "original_price": 174.0,
+      "expires_at": "2027-01-03T00:00:00+00:00",
+      "discovered_at": "2026-12-17T06:21:47.731764+00:00",
+      "confidence": 80,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Amazon · Verified 14 mins ago KamruiAMD R7 7730U  Mini PC  w/ 16GB RAM & 512GB SSD $418 $450 free shipping more This mini PC packs a Ryzen 7 processor with 16GB RAM and a 512GB SSD into a compact form factor, making it a solid pick for home office work or light multitasking without the footprint of a full tower. Amazon has it at $418.49, about $31 off the $449.99 list price. Apply coupon code \"Z9IP16LX\" for a savings of $31.50. Buy Now at Amazon Features AMD Ryzen 7 7730U 8-core processor 16GB R"
+      "raw_text": "New eBay · Verified 58 mins ago Open-Box Ultimea Poseidon D60 5.1 Soundbar $84 $174 free shipping more With promo code \"VIPDEC2026SAVE8\", the open-box Ultimea Poseidon D60 5.1 Soundbar drops to $83.72.  You'd pay at least $153 for a factory-sealed unit.  Shipping is free.  Deal ends January 3rd. Buy Now at eBay Features Dolby Atmos support 410W total power output 5.1 channel setup with 3 front channels, 2 surround speakers, and 1 subwoofer"
     }
   ]
 }

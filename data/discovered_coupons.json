@@ -1,36 +1,7 @@
 {
-  "last_run": "2026-12-18T14:10:44.578955+00:00",
-  "total_raw": 37,
-  "total_unique": 7,
-  "total_sending": 2,
-  "coupons": [
-    {
-      "coupon_code": "HZN07JUV",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22515841",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "percentage",
-      "discount_value": "50%",
-      "original_price": 30.0,
-      "discovered_at": "2026-12-18T14:10:43.082962+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Amazon · Verified 4 mins ago Wise Block 16-in-1 Christmas Building Blocks 711-Piece Set $15 $30 free shipping w/ Prime more Good for kids who like building multiple small sets instead of one big model, since this one offers 16 different designs from the same 711-piece box, and it's currently $15.37 (51%) off the $30 list price. Apply coupon code \"HZN07JUV\" for a savings of $15.37. Buy Now at Amazon Features Build 16 unique Christmas-themed models Transform 16 mini builds into one large stocking "
-    },
-    {
-      "coupon_code": "WINDOW",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501120",
-      "product_title": "Buy Now at Vantrue",
-      "discount_type": "fixed",
-      "discount_value": "$355.00",
-      "original_price": 645.0,
-      "discovered_at": "2026-12-18T14:10:43.533734+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Vantrue · Verified 6 mins ago Vantrue Nexus N5S 4-Channel Dash Cam Bundle w/ VP03 LTE $355 $645 free shipping more Dash cam setups like this suit drivers who want front, cabin, and rear coverage plus LTE connectivity for remote access to footage without pulling the SD card. Apply coupon code \"NEDASH45\" for a savings of $290. Note: the shipping protection charge can be removed in cart (click on cart from the checkout window). Buy Now at Vantrue Features Four-channel 360-degree recording with Sony"
-    }
-  ]
+  "last_run": "2026-12-18T19:06:05.379380+00:00",
+  "total_raw": 25,
+  "total_unique": 5,
+  "total_sending": 0,
+  "coupons": []
 }

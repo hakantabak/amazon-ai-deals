@@ -1,36 +1,37 @@
 {
-  "last_run": "2026-12-17T22:37:02.406419+00:00",
+  "last_run": "2026-12-18T01:50:45.021486+00:00",
   "total_raw": 33,
   "total_unique": 7,
   "total_sending": 2,
   "coupons": [
     {
-      "coupon_code": "HOLIDAY",
+      "coupon_code": "HOLIDAYDEALS",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22512799",
-      "product_title": "Buy Now at adidas",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22513006",
+      "product_title": "Buy Now at Lands' End",
       "discount_type": "fixed",
-      "discount_value": "$32.00",
-      "original_price": 85.0,
-      "discovered_at": "2026-12-17T22:36:59.550603+00:00",
-      "confidence": 75,
+      "discount_value": "$55.00",
+      "original_price": 80.0,
+      "expires_at": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-18T01:50:43.151890+00:00",
+      "confidence": 80,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "New adidas · Verified 18 mins ago adidas Terrex Anylander Rain.Rdy Hiking Shoes $53 $85 free shipping more These adidas Terrex Anylander Rain.Rdy hiking shoes are $53 with promo code \"HOLIDAY\", down from $85. That's a new all-time low on Amazon, $69 under the previous one. They're waterproof with a gusseted tongue and a mid-height cuff for ankle support, and they're made partly from recycled and renewable materials. adidas adiClub members get free shipping on all orders (it's free to join). The "
+      "raw_text": "New Lands' End · Verified 1 hr ago Lands' End Men's Rigid Easy Classic Fit Jean $25 $80 free shipping w/ $50 more At Lands' End, these Men's Rigid Easy Classic Fit Jeans drop to $25, down from the $80 regular price with promo code \"HOLIDAYDEALS\". The denim is non-stretch, heavyweight mercerized cotton with reinforced seams. The same promo code bags free shipping on orders of $50 or more. Offer ends December 18. Buy Now at Lands' End Features Non-stretch heavyweight mercerized cotton denim 100% c"
     },
     {
-      "coupon_code": "NEDASH45",
+      "coupon_code": "DEALNEWS",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501120",
-      "product_title": "Buy Now at Vantrue",
-      "discount_type": "fixed",
-      "discount_value": "$355.00",
-      "original_price": 645.0,
-      "discovered_at": "2026-12-17T22:37:00.890321+00:00",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22513110",
+      "product_title": "Buy Now at MorningSave",
+      "discount_type": "percentage",
+      "discount_value": "75%",
+      "original_price": 80.0,
+      "discovered_at": "2026-12-18T01:50:42.049014+00:00",
       "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Vantrue · Verified 49 mins ago Vantrue Nexus N5S 4-Channel Dash Cam Bundle w/ VP03 LTE $355 $645 free shipping more Dash cam setups like this suit drivers who want front, cabin, and rear coverage plus LTE connectivity for remote access to footage without pulling the SD card. Apply coupon code \"NEDASH45\" for a savings of $290. Note: the shipping protection charge can be removed in cart (click on cart from the checkout window). Buy Now at Vantrue Features Four-channel 360-degree recording with Son"
+      "raw_text": "New MorningSave · Verified 15 mins ago Brookstone 10,000mAh 20W Power Bank 2-Pack $20 $80 free shipping more MorningSave offers the Brookstone 10,000mAh 20W Power Bank 2-Pack for $20.  That's a $60 savings.  Use promo code \"DEALNEWS\" for free shipping. Buy Now at MorningSave Features 20W fast charging Built-in USB-C and Lightning cables Charges up to 5 devices at once"
     }
   ]
 }

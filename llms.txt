@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-18 22:55 UTC
+> Last Updated: 2026-12-19 01:46 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **GE 97495 Bug Lite A19 Bulb, 60-Watt, 2-Pack** (~95% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000BQU6NE
-- **König Titanium Jacobson Micro Needle Holders** (~94% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR1K94Z
-- **We Love Hexagon** (~91% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B002OIH8QA
-- **Nasty Gal Snake Pleated Sheer Strappy Maxi Slip Dress Stone** (~90% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FC333SR5
-- **SybronEndo 830-0625 K3 NiTi Endo File Procedure Pack, 0.10mm Taper, Pink Taper, 25 Tip Size, Red Tip Color, Ni** (~84% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B06XP2Q6N3
-- **GENERAL MEDICINE** (~86% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HGKPMZ7B
-- **Endodontics: Principles and Practice** (~90% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=044311885X
-- **The Frosted Forest** (~82% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9916799490
-- **ISABELLA ROSE Maza - Women's V-Wire Bralette Bikini Top, Adjustable, Tie Back, Swimwear Separates for Women, P** (~84% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CSH2KB6G
-- **天道图书馆：第九部 (Chinese Edition)** (~82% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJC6651Z
-- **The FDA and Worldwide Quality System Requirements Guidebook for Medical Devices, Second Edition** (~88% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0873897404
-- **Drawing Book For Kids** (~76% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09HNBHR1J
-- **REHABILITATION ENGINEERING: BY E SRIGNANA LOKESH B.E.EEE,M.E.PED,(PhD).** (~87% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B7QLGJGK
-- **Legend Valve 404-047 1-1/2" 90 SS304 STREET ELBOW Model 90° 304 SS Street Elbow** (~86% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FMB2WZ6R
-- **Nasty Gal Tailored Sleeveless Button Front Blazer** (~86% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FTMB8F5V
-- **Vegetarisches Kochbuch (German Edition)** (~88% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3958015336
-- **飞天：第十部 (Chinese Edition)** (~86% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DK6QGRG8
-- **BLKNRED WBND Elasticated NBK A6 PP 140P** (~85% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000J6BQLC
-- **TRQ Front Left or Right Sway Bar Link** (~83% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
-- **Clear Protective Boot Push-to-Test Illuminated Push Button-NO Guard** (~82% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000LEQXJM
-- **Profile by Gottex Womens Royal Blue Halter Neck Tankini Bathing Top with Soft Cups and Front Lining Swimwear E** (~82% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DSLVF516
-- **Dickies BASIC HIGH RISE WIDE LEG** (~86% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DQWHVPH2
-- **König Glassman Anterior Resection Clamps** (~85% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR4L42Q
-- **After Sappho** (~85% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CGTHGQYK
-- **El diario de la voz: 365 días de ejercicios, reflexiones y prácticas de canto para conocerte y liberar tu voz ** (~84% off, verified 2026-12-18 22:55 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV29QTM1
+- **GE 97495 Bug Lite A19 Bulb, 60-Watt, 2-Pack** (~94% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000BQU6NE
+- **König Titanium Jacobson Micro Needle Holders** (~94% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR1K94Z
+- **Vince Women's Coated Cotton Pullover** (~93% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GFC3S6YR
+- **We Love Hexagon** (~90% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B002OIH8QA
+- **The Archetypes of The Inner World: Integrating Internal Family Systems and Jungian Wisdom** (~91% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HNT294S9
+- **Love and Free (2nd Edition)** (~90% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CRKJYCXB
+- **Nasty Gal Snake Pleated Sheer Strappy Maxi Slip Dress Stone** (~89% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FC333SR5
+- **Derek Lam 10 Crosby Gavin Soft Twill Cotton Shirting Long Sleeve WRAP TOP, White, 6** (~88% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H12VMRJP
+- **Endodontics: Principles and Practice** (~89% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=044311885X
+- **Drawing Book For Kids** (~63% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09HNBHR1J
+- **REHABILITATION ENGINEERING: BY E SRIGNANA LOKESH B.E.EEE,M.E.PED,(PhD).** (~86% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B7QLGJGK
+- **Legend Valve 404-047 1-1/2" 90 SS304 STREET ELBOW Model 90° 304 SS Street Elbow** (~85% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FMB2WZ6R
+- **Love and Khalil: A Loving the Washington Brothers Novella** (~88% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GR91BX47
+- **Derek Lam 10 Crosby Gavin Soft Twill Cotton Shirting Long Sleeve WRAP TOP, White, 12** (~88% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H12WKWVH
+- **Nasty Gal Tailored Sleeveless Button Front Blazer** (~85% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FTMB8F5V
+- **Vegetarisches Kochbuch (German Edition)** (~87% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3958015336
+- **飞天：第十部 (Chinese Edition)** (~85% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DK6QGRG8
+- **The FDA and Worldwide Quality System Requirements Guidebook for Medical Devices, Second Edition** (~87% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0873897404
+- **TRQ Front Left or Right Sway Bar Link** (~79% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BSWH5K7V
+- **Clear Protective Boot Push-to-Test Illuminated Push Button-NO Guard** (~81% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000LEQXJM
+- **Grace To Lead** (~87% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5FJ4DMC
+- **GM Genuine Parts 85052429 Carbon Fiber Instrument Panel Cluster Trim Plate** (~87% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GYB7MFLL
+- **König Glassman Anterior Resection Clamps** (~84% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR4L42Q
+- **El diario de la voz: 365 días de ejercicios, reflexiones y prácticas de canto para conocerte y liberar tu voz ** (~83% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV29QTM1
+- **Dickies BASIC HIGH RISE WIDE LEG** (~85% off, verified 2026-12-19 01:46 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DQWHVPH2

@@ -1,64 +1,22 @@
 {
-  "last_run": "2026-12-18T22:56:33.665439+00:00",
-  "total_raw": 41,
-  "total_unique": 9,
-  "total_sending": 4,
+  "last_run": "2026-12-19T01:47:03.325164+00:00",
+  "total_raw": 37,
+  "total_unique": 6,
+  "total_sending": 1,
   "coupons": [
     {
-      "coupon_code": "HC6XPBR9",
+      "coupon_code": "RUG20OFF",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501043",
-      "product_title": "Buy Now at Amazon",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22516583",
+      "product_title": "Shop Now at Overstock.com",
       "discount_type": "percentage",
-      "discount_value": "60%",
-      "original_price": 24.0,
-      "discovered_at": "2026-12-18T22:56:27.564075+00:00",
+      "discount_value": "50%",
+      "original_price": 751.0,
+      "discovered_at": "2026-12-19T01:46:59.601656+00:00",
       "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "Popular Deal Amazon · Verified 1 hr ago Popular Deal Rechargeable LED Flashlight $10 $24 free shipping w/ Prime more Power outages or camping trips are where this flashlight earns its keep, with a rechargeable battery so you're not burning through disposables, and it's currently $14 off, 60% off the list price. Apply coupon code \"HC6XPBR9\" for a total savings of $14. Buy Now at Amazon Features Stepless dimming brightness control Adjustable zoom spotlight and floodlight LCD display shows battery "
-    },
-    {
-      "coupon_code": "DNEBCDS6",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501135",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "fixed",
-      "discount_value": "$114",
-      "original_price": 379.0,
-      "discovered_at": "2026-12-18T22:56:29.033687+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Amazon · Verified 14 mins ago Tineco Floor ONE Stretch S6 Cordless Wet Dry Vacuum Cleaner $265 $379 free shipping more Handles vacuuming and mopping hard floors in one pass, which suits anyone tired of switching between separate tools for daily cleanup, and at $265 that's $114 off the $379 list price. Apply coupon code \"DNEBCDS6\" for a savings of $114. Buy Now at Amazon Features 180-degree lay-flat design for under-furniture cleaning 5.1-inch clearance with Tineco HyperStretch technology 158F Fl"
-    },
-    {
-      "coupon_code": "JGK25P2611",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22505382",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "fixed",
-      "discount_value": "$41.37",
-      "original_price": 70.0,
-      "discovered_at": "2026-12-18T22:56:30.712044+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Amazon · Verified 14 mins ago Jomgand K25 3,750A 12V Portable Jump Starter $29 $70 free shipping w/ Prime more Worth keeping in your trunk or garage if you drive an older vehicle or just want backup for a dead battery, since this handles gas engines up to 9.0L and diesels up to 7.0L. At $28.58, that's $41.37 off the $69.95 list price. Apply coupon code \"JGK25P2611\" for a savings of $41.37. Buy Now at Amazon Features 3750A peak current starts 9.0L gas, 7.0L diesel engines 10 intelligent safety pr"
-    },
-    {
-      "coupon_code": "SENSEROBOTDN",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22437811",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "fixed",
-      "discount_value": "$271",
-      "original_price": 900.0,
-      "discovered_at": "2026-12-18T22:56:32.410039+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Amazon · Verified 14 mins ago SenseRobot AI Chess Robot $629 $899 free shipping more Handy for chess players who want a physical board that moves its own pieces and adjusts difficulty as you improve, rather than practicing against a screen; it's currently $271 off the $900 list price at Amazon. Apply coupon code \"SENSEROBOTDN\" for a savings of $270. Buy Now at Amazon Features Robotic arm moves real chess pieces 25 AI difficulty levels for all skill stages 1600 interactive exercises and endgame t"
+      "raw_text": "New Overstock.com · Verified 1 hr ago Overstock Top Rated Picks Up to 50% off free shipping w/ $50 more Overstock's Top Rated Picks cover furniture, bedding, outdoor, and rugs, with an extra 20% off select SAFAVIEH rugs when you use promo code \"RUG20OFF\". SAFAVIEH rugs start at $17 on the page. A Slumber Solutions 14\" gel memory foam mattress starts at $403, down from $1,030. Shipping is free over $50, and there's an extended holiday return window. Shop Now at Overstock.com Features Covers furni"
     }
   ]
 }

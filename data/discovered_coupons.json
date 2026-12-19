@@ -1,22 +1,7 @@
 {
-  "last_run": "2026-12-19T07:07:42.447208+00:00",
-  "total_raw": 29,
+  "last_run": "2026-12-19T13:26:22.378999+00:00",
+  "total_raw": 37,
   "total_unique": 6,
-  "total_sending": 1,
-  "coupons": [
-    {
-      "coupon_code": "QP63JEJC",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22516168",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "fixed",
-      "discount_value": "$21",
-      "original_price": 40.0,
-      "discovered_at": "2026-12-19T07:07:41.521628+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Popular Deal Amazon · Verified 45 mins ago Popular Deal GinJee 809S and S12 Cordless Hair Clipper and Trimmer Set $19 $40 free shipping w/ Prime more This set pairs a full clipper with a detail trimmer for lineups and edging, a practical combo if you're cutting hair at home instead of booking regular salon visits, and it's currently $21 off the $40 list price. Apply coupon code \"QP63JEJC\" for a savings of $21. Buy Now at Amazon Features 2-in-1 clipper and trimmer grooming set High-speed carbon s"
-    }
-  ]
+  "total_sending": 0,
+  "coupons": []
 }

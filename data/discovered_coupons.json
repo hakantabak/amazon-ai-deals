@@ -1,22 +1,22 @@
 {
-  "last_run": "2026-12-19T01:47:03.325164+00:00",
-  "total_raw": 37,
+  "last_run": "2026-12-19T07:07:42.447208+00:00",
+  "total_raw": 29,
   "total_unique": 6,
   "total_sending": 1,
   "coupons": [
     {
-      "coupon_code": "RUG20OFF",
+      "coupon_code": "QP63JEJC",
       "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22516583",
-      "product_title": "Shop Now at Overstock.com",
-      "discount_type": "percentage",
-      "discount_value": "50%",
-      "original_price": 751.0,
-      "discovered_at": "2026-12-19T01:46:59.601656+00:00",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22516168",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$21",
+      "original_price": 40.0,
+      "discovered_at": "2026-12-19T07:07:41.521628+00:00",
       "confidence": 75,
       "community_upvotes": 0,
       "verified": true,
-      "raw_text": "New Overstock.com · Verified 1 hr ago Overstock Top Rated Picks Up to 50% off free shipping w/ $50 more Overstock's Top Rated Picks cover furniture, bedding, outdoor, and rugs, with an extra 20% off select SAFAVIEH rugs when you use promo code \"RUG20OFF\". SAFAVIEH rugs start at $17 on the page. A Slumber Solutions 14\" gel memory foam mattress starts at $403, down from $1,030. Shipping is free over $50, and there's an extended holiday return window. Shop Now at Overstock.com Features Covers furni"
+      "raw_text": "Popular Deal Amazon · Verified 45 mins ago Popular Deal GinJee 809S and S12 Cordless Hair Clipper and Trimmer Set $19 $40 free shipping w/ Prime more This set pairs a full clipper with a detail trimmer for lineups and edging, a practical combo if you're cutting hair at home instead of booking regular salon visits, and it's currently $21 off the $40 list price. Apply coupon code \"QP63JEJC\" for a savings of $21. Buy Now at Amazon Features 2-in-1 clipper and trimmer grooming set High-speed carbon s"
     }
   ]
 }

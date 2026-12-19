@@ -1,28 +1,28 @@
 {
   "dealnews": {
     "source": "dealnews",
-    "last_success": "2026-12-19T01:46:50.943941+00:00",
+    "last_success": "2026-12-19T07:07:37.512668+00:00",
     "last_failure": null,
     "last_error": null,
     "consecutive_failures": 0,
-    "total_requests": 24,
+    "total_requests": 25,
     "total_failures": 0,
     "total_coupons_found": 0,
-    "avg_response_time_ms": 215.79663952191672,
+    "avg_response_time_ms": 214.54856872558594,
     "is_healthy": true,
     "cooldown_until": null
   },
   "slickdeals": {
     "source": "slickdeals",
     "last_success": null,
-    "last_failure": "2026-12-19T01:47:03.175303+00:00",
+    "last_failure": "2026-12-19T07:07:42.375775+00:00",
     "last_error": "HTTPError: 410 Client Error: Gone for url: https://coupons.slickdeals.net/amazon/",
-    "consecutive_failures": 24,
-    "total_requests": 24,
-    "total_failures": 24,
+    "consecutive_failures": 25,
+    "total_requests": 25,
+    "total_failures": 25,
     "total_coupons_found": 0,
     "avg_response_time_ms": 0.0,
     "is_healthy": false,
-    "cooldown_until": "2026-12-19T01:52:03.175330+00:00"
+    "cooldown_until": "2026-12-19T07:12:42.375794+00:00"
   }
 }

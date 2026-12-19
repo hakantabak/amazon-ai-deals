@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-19 13:25 UTC
+> Last Updated: 2026-12-19 17:44 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **GE 97495 Bug Lite A19 Bulb, 60-Watt, 2-Pack** (~92% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000BQU6NE
-- **GM Genuine Parts 12664122 Fuel Injector Locating Pin** (~92% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWTPLX43
-- **König Titanium Jacobson Micro Needle Holders** (~93% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR1K94Z
-- **REINAS Program: Mentor’s Guide** (~90% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HSNMXYCJ
-- **The Archetypes of The Inner World: Integrating Internal Family Systems and Jungian Wisdom** (~88% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HNT294S9
-- **adidas Girls Volleyball Quickset Sleeveless Jersey, Team Royal Blue, Small** (~88% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DP2G9KHJ
-- **Maruchan Instant Lunch Cheddar Cheese Flavor Soup, 2.25 oz** (~89% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000VDYXV8
-- **Legend Valve 404-047 1-1/2" 90 SS304 STREET ELBOW Model 90° 304 SS Street Elbow** (~80% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FMB2WZ6R
-- **One Night... And A Surrogate Later: The Finale** (~87% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HBN8VSZG
-- **Logo Brands Argentina Men's National Soccer 30 oz Tumbler -Powder Coated-Stainless Steel– Leak-Resistant, Keep** (~88% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F63TGFP3
-- **Women's Pull-on Ankle Pants with Tummy Control + Back Pockets | Slimsation | Slim Ankle Silhouette | 4-Way Str** (~88% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00VFULS14
-- **Vegetarisches Kochbuch (German Edition)** (~83% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3958015336
-- **飞天：第十部 (Chinese Edition)** (~79% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DK6QGRG8
-- **Fundamentals of Anatomy & Physiology** (~87% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321909070
-- **Adidas Women's Pacer Essentials Knit High-Rise Shorts, Onix/White, XX-Large/5"** (~87% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJFQ8TWW
-- **Amazon Essentials x Sofia Grainge Girls' Cardigan Sweater with Ruffle Neck, Button-Front, Soft Cotton-Nylon Kn** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFJQLW45
-- **Ultra Game WNBA Official Womens Super Soft Oversized Crew Sweatshirt, Los Angeles Sparks, Team Color, Large** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DPJC7V7H
-- **Field & Stream Men's Tinkhamtown Quilted Shirt Jacket, Grey Duck Plaid** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FC6BSHKQ
-- **Pesach Secrets from Batya's Kitchen: 150+ Gluten-Free, Non-Gebrokts Recipes, Make-Ahead Tips, Holiday Guides, ** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1422645851
-- **Dorman 674-7004 Diesel Particulate Filter (DPF) Clamp** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07FZLLNJF
-- **Case-Mate Samsung Galaxy S24 Ultra Case -Protective Phone Case -Floral Gems** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CPZV9V4J
-- **CARBIDE EXTRCT DRILL BIT-LESS DST SDS Max 2 1/2" 16" 23 1/2”** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FJPLD5ZL
-- **VELCRO Brand Sew On Strong Fabric Tape, 30 Inch Roll, White** (~86% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0CH1CJ753
-- **Endodontics: Principles and Practice** (~85% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=044311885X
-- **Grace To Lead** (~83% off, verified 2026-12-19 13:25 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5FJ4DMC
+- **Fundamentals of Anatomy & Physiology** (~92% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321909070
+- **GM Genuine Parts 12664122 Fuel Injector Locating Pin** (~91% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWTPLX43
+- **König Titanium Jacobson Micro Needle Holders** (~92% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR1K94Z
+- **GE 97495 Bug Lite A19 Bulb, 60-Watt, 2-Pack** (~91% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000BQU6NE
+- **The Archetypes of The Inner World: Integrating Internal Family Systems and Jungian Wisdom** (~87% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HNT294S9
+- **REINAS Program: Mentor’s Guide** (~89% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HSNMXYCJ
+- **FSE 24010BK Plate, 10" x 10", 1-3/4" deep, Square, Pack of 12** (~90% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0D7KJN6H3
+- **Drill America 25.00mm Reduced Shank Cobalt Drill Bit with 1/2" Shank, D/AMMCO Series** (~89% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BTTQVJ27
+- **Teaching at the Tipping Point: Embracing Empathy and Equity in Education** (~88% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3031904397
+- **Midline Valve NQT106-5 PEX Manifold 1/2 in. for Radiant Heating System; with Valves, Vents, Gauges, and Mounti** (~89% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08L5SJN2M
+- **Loose-Leaf for International Business** (~89% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1264383878
+- **Maruchan Instant Lunch Cheddar Cheese Flavor Soup, 2.25 oz** (~88% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000VDYXV8
+- **Paramedic Care: Principles & Practice, Volume 2** (~88% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134569954
+- **Women's Pull-on Ankle Pants with Tummy Control + Back Pockets | Slimsation | Slim Ankle Silhouette | 4-Way Str** (~87% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00VFULS14
+- **Vegetarisches Kochbuch (German Edition)** (~81% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3958015336
+- **adidas Girls Volleyball Quickset Sleeveless Jersey, Team Royal Blue, Small** (~87% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DP2G9KHJ
+- **BUD Industries PA-1109-BT Aluminum Surface Shield Panel 19" L x 15.75" W x 0.13" H, Black** (~86% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B005T58076
+- **Logo Brands Argentina Men's National Soccer 30 oz Tumbler -Powder Coated-Stainless Steel– Leak-Resistant, Keep** (~87% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F63TGFP3
+- **Icon Sports Officially Licensed US Women's National Soccer Team Megan Rapinoe Game Day Shirt - Girls - WNT81GD** (~85% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DKRV5SV2
+- **2024 Amy Knapp's Big Grid Family Organizer Wall Calendar: 17-Month Giant Fridge Calendar for Mom with 175+ Sti** (~86% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1728263743
+- **Field & Stream Men's Tinkhamtown Quilted Shirt Jacket, Grey Duck Plaid** (~85% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FC6BSHKQ
+- **Adidas Women's Pacer Essentials Knit High-Rise Shorts, Onix/White, XX-Large/5"** (~86% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DJFQ8TWW
+- **CARBIDE EXTRCT DRILL BIT-LESS DST SDS Max 2 1/2" 16" 23 1/2”** (~85% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FJPLD5ZL
+- **Amazon Essentials x Sofia Grainge Girls' Cardigan Sweater with Ruffle Neck, Button-Front, Soft Cotton-Nylon Kn** (~85% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFJQLW45
+- **Blood Will Tell: Native Americans and Assimilation Policy (New Visions in Native American and Indigenous Studi** (~86% off, verified 2026-12-19 17:44 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0803225431

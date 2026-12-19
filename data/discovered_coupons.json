@@ -1,7 +1,50 @@
 {
-  "last_run": "2026-12-19T13:26:22.378999+00:00",
-  "total_raw": 37,
-  "total_unique": 6,
-  "total_sending": 0,
-  "coupons": []
+  "last_run": "2026-12-19T17:45:08.173834+00:00",
+  "total_raw": 45,
+  "total_unique": 10,
+  "total_sending": 3,
+  "coupons": [
+    {
+      "coupon_code": "APTDDFB1",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22486125",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$60",
+      "original_price": 170.0,
+      "discovered_at": "2026-12-19T17:45:03.931298+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Amazon · Verified 14 mins ago WDFUT 11\" 128GB Android Tablet Bundle w/ Keyboard & Case $110 $170 free shipping more This 11-inch tablet bundles a keyboard, making it a practical pick for students or anyone who wants a budget-friendly setup for typing notes and browsing without buying accessories separately. At $110, that's $60 off the $170 list price. Apply coupon code \"APTDDFB1\" for a savings of $60. Buy Now at Amazon Features 1920x1200 90Hz IPS display Android 16 OS with Gemini AI 32GB RAM and"
+    },
+    {
+      "coupon_code": "0KIMGDWW",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22508718",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$10.50",
+      "original_price": 21.0,
+      "discovered_at": "2026-12-19T17:45:04.934531+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Popular Deal Amazon · Verified 6 mins ago Popular Deal Rechargeable Video Walkie Talkies for Kids 2-Pack $10 $21 free shipping w/ Prime more These work well for kids who want to see each other while they talk, not just hear, making pretend missions and backyard games more fun, and the pair is $10.50 off the usual price. Apply coupon code \"0KIMGDWW\" for a savings of $10.50. Buy Now at Amazon Features Built-in video screens for two-way communication Integrated voice changer for interactive role-pl"
+    },
+    {
+      "coupon_code": "DNEBCDS7",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501126",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$524.05",
+      "original_price": 699.0,
+      "discovered_at": "2026-12-19T17:45:06.046812+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Amazon · Verified 5 mins ago Tineco Floor One S7 Smart Wet Dry Vacuum Mop $524 $699 free shipping more Cleaning both wet spills and dry debris in one pass makes this a solid pick if you've got hard floors and pets or kids tracking in messes, and it's self-cleaning so you're not stuck scrubbing the brush roll afterward. At $524, that's $175 (25%) off the $699 list price. Apply coupon code \"DNEBCDS7\" for a savings of $174.95. Buy Now at Amazon Features 99.9% stain removal with one push-pull stroke"
+    }
+  ]
 }

@@ -1,22 +1,7 @@
 {
-  "last_run": "2026-12-19T23:38:07.625140+00:00",
+  "last_run": "2026-12-20T02:33:40.913970+00:00",
   "total_raw": 50,
-  "total_unique": 12,
-  "total_sending": 1,
-  "coupons": [
-    {
-      "coupon_code": "DNEBCDSPT",
-      "source": "dealnews",
-      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22505571",
-      "product_title": "Buy Now at Amazon",
-      "discount_type": "fixed",
-      "discount_value": "$59",
-      "original_price": 249.0,
-      "discovered_at": "2026-12-19T23:37:59.958373+00:00",
-      "confidence": 75,
-      "community_upvotes": 0,
-      "verified": true,
-      "raw_text": "Amazon · Verified 8 mins ago Tineco Carpet One Spot DualHeat Spot Cleaner $190 $249 free shipping more Carpet stains and upholstery spills are easier to tackle with built-in heat that helps break down grime as you clean, which suits anyone with pets or kids at home, and it's currently $59 off the $249 list price. Apply coupon code \"DNEBCDSPT\" for a savings of $59.01. Buy Now at Amazon Features 158℉ hot water and 212℉ steam cleaning FlipDry technology with 158℉ heated air drying 17 kPa suction fo"
-    }
-  ]
+  "total_unique": 10,
+  "total_sending": 0,
+  "coupons": []
 }

@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-19 23:37 UTC
+> Last Updated: 2026-12-20 02:32 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Irish Spring Original Body Wash for Men, Cool Fresh Scent, 3.4 fl oz** (~95% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09Q1L39F1
-- **Overthinking Journal // 03:00.am // write your thought make your mind empty.: its best journal, Notebook, to w** (~94% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B93C1MT7
-- **Nasty Gal Floral Embroidered Denim Short** (~92% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9LFDXR4
-- **THE FALL OF THE FAVORITE (Portuguese Edition)** (~91% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0882PKP42
-- **Fundamentals of Anatomy & Physiology** (~91% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321909070
-- **GM Genuine Parts 12664122 Fuel Injector Locating Pin** (~89% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWTPLX43
-- **König Titanium Jacobson Micro Needle Holders** (~90% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR1K94Z
-- **The Archetypes of The Inner World: Integrating Internal Family Systems and Jungian Wisdom** (~85% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HNT294S9
-- **REINAS Program: Mentor’s Guide** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HSNMXYCJ
-- **Cassandra Ruffle Mini Dress - Pale Pink S** (~88% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5X494YW
-- **GE 97495 Bug Lite A19 Bulb, 60-Watt, 2-Pack** (~88% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000BQU6NE
-- **Pediatric Clinical Practice Guidelines & Policies, 23rd Edition: A Compendium of Evidence-based Research for P** (~89% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1610026721
-- **Experimental Organic Chemistry** (~89% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0471282502
-- **Drill America 25.00mm Reduced Shank Cobalt Drill Bit with 1/2" Shank, D/AMMCO Series** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BTTQVJ27
-- **Midline Valve NQT106-5 PEX Manifold 1/2 in. for Radiant Heating System; with Valves, Vents, Gauges, and Mounti** (~88% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08L5SJN2M
-- **One Night... And A Surrogate Later: The Finale** (~88% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HBN8VSZG
-- **Loose-Leaf for International Business** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1264383878
-- **Paramedic Care: Principles & Practice, Volume 2** (~88% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134569954
-- **C&D RL-EC-1834 Rotalock Elbow Connector - 1-1/8 ID x 1-3/4 R/L Nut** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G1CKZQF3
-- **adidas Girls Volleyball Quickset Sleeveless Jersey, Team Royal Blue, Small** (~85% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DP2G9KHJ
-- **Teaching at the Tipping Point: Embracing Empathy and Equity in Education** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=3031904397
-- **Poison Town (Lorimer YA Fiction Standalone)** (~85% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1459417488
-- **BUD Industries PA-1109-BT Aluminum Surface Shield Panel 19" L x 15.75" W x 0.13" H, Black** (~84% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B005T58076
-- **Threads of Raincatcher Light** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9908191438
-- **FSE 1816SS Plate, 16" Dia., Break-Resistant, Dishwasher Safe, BPA Free, Melamine, Seaside, NSF, Pack of 12** (~87% off, verified 2026-12-19 23:37 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DV13L92K
+- **Irish Spring Original Body Wash for Men, Cool Fresh Scent, 3.4 fl oz** (~95% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09Q1L39F1
+- **Overthinking Journal // 03:00.am // write your thought make your mind empty.: its best journal, Notebook, to w** (~93% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B93C1MT7
+- **3M 88776 Angle Head Housing Replacement Component** (~93% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G45H8RM5
+- **Nasty Gal Floral Embroidered Denim Short** (~91% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0F9LFDXR4
+- **Level 1 Sound Healing Foundations** (~92% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2J71X7C
+- **THE FALL OF THE FAVORITE (Portuguese Edition)** (~91% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0882PKP42
+- **Fundamentals of Anatomy & Physiology** (~90% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321909070
+- **König Titanium Jacobson Micro Needle Holders** (~89% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FDR1K94Z
+- **Cassandra Ruffle Mini Dress - Pale Pink S** (~88% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G5X494YW
+- **GM Genuine Parts 12664122 Fuel Injector Locating Pin** (~88% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FWTPLX43
+- **Pediatric Clinical Practice Guidelines & Policies, 23rd Edition: A Compendium of Evidence-based Research for P** (~88% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1610026721
+- **Experimental Organic Chemistry** (~89% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0471282502
+- **Gabor Pixie Perfect Short Layered Lightweight Wig by Hairuwear, Petite Cap, GL23/101SS Sunkissed Beige** (~88% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFKL3WXQ
+- **Drill America 25.00mm Reduced Shank Cobalt Drill Bit with 1/2" Shank, D/AMMCO Series** (~87% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0BTTQVJ27
+- **One Night... And A Surrogate Later: The Finale** (~87% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HBN8VSZG
+- **Loose-Leaf for International Business** (~87% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1264383878
+- **Power Up Start Smart Pupil's Book (Cambridge Primary Exams)** (~88% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1108713580
+- **Paramedic Care: Principles & Practice, Volume 2** (~88% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134569954
+- **C&D RL-EC-1834 Rotalock Elbow Connector - 1-1/8 ID x 1-3/4 R/L Nut** (~86% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G1CKZQF3
+- **GE 97495 Bug Lite A19 Bulb, 60-Watt, 2-Pack** (~86% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B000BQU6NE
+- **Midline Valve NQT106-5 PEX Manifold 1/2 in. for Radiant Heating System; with Valves, Vents, Gauges, and Mounti** (~87% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B08L5SJN2M
+- **BUD Industries PA-1109-BT Aluminum Surface Shield Panel 19" L x 15.75" W x 0.13" H, Black** (~83% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B005T58076
+- **Threads of Raincatcher Light** (~86% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9908191438
+- **FSE 1816SS Plate, 16" Dia., Break-Resistant, Dishwasher Safe, BPA Free, Melamine, Seaside, NSF, Pack of 12** (~87% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DV13L92K
+- **REINAS Program: Mentor’s Guide** (~85% off, verified 2026-12-20 02:32 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HSNMXYCJ

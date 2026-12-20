@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-20 18:57 UTC
+> Last Updated: 2026-12-20 22:03 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Oakley Mens Relax Tee 2.0, Flame Red, Medium** (~96% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGW3HZZY
-- **Coding for Pediatrics 2024: A Manual for Pediatric Documentation and Payment** (~94% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1610026853
-- **Irish Spring Original Body Wash for Men, Cool Fresh Scent, 3.4 fl oz** (~92% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09Q1L39F1
-- **Principles of Human Physiology** (~92% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321819349
-- **The Five Thrones of Virtue: Book One – Builders, Dreamers, Weavers** (~91% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FPCC5T5D
-- **Level 1 Sound Healing Foundations** (~89% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2J71X7C
-- **3M 88776 Angle Head Housing Replacement Component** (~91% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G45H8RM5
-- **Nasty Gal Asymmetric Button Waistcoat** (~90% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV98N17J
-- **Overthinking Journal // 03:00.am // write your thought make your mind empty.: its best journal, Notebook, to w** (~89% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B93C1MT7
-- **THE FALL OF THE FAVORITE (Portuguese Edition)** (~86% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0882PKP42
-- **Armani Exchange Men's Center Logo Milano/New York Logo Tee, Black/Crushed Grape, Large** (~89% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGZY6HPZ
-- **The Emergence of Latin America in the Nineteenth Century** (~88% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0195084020
-- **maison blanche All Gender Knitted Cropped Sweater, Coconut Milk, 2** (~88% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09W8SWSGB
-- **Carl Fischer Melodious Etudes for Trombone, Vol. 2** (~87% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00DJU3QJK
-- **Experimental Organic Chemistry** (~89% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0471282502
-- **Inventory Management: Principles, Concepts and Techniques (Materials Management Logistics Series, 12)** (~88% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0792383249
-- **Best Of Horror: Dracula And Frankenstein** (~87% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9390896681
-- **The Rights and Responsibilities of the Modern University: The Rise of the Facilitator University** (~88% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1594608989
-- **Paramedic Care: Principles & Practice, Volume 2** (~88% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134569954
-- **Responding to Student Trauma: A Toolkit for Schools in Times of Crisis (Free Spirit Professional®)** (~88% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1631986481
-- **The Truce: Lessons from an L.A. Gang War** (~86% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0801473055
-- **Simone Perele Women's Intrigue Triangle Contour White 32D** (~86% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FZ7VXRCT
-- **State v. Baker: Third Edition Case File (NITA)** (~87% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1601562942
-- **Threads of Raincatcher Light** (~80% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=9908191438
-- **Dress the Population Womens Nicole Sleeveless Bodycon Stretch Midi Sheath Dress, Black, Large US** (~87% off, verified 2026-12-20 18:57 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B07TL5FT1J
+- **Strategic Data Governance Policy List: A pocket reference of cold hard truth to help businesses implement emer** (~96% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FK41NX1R
+- **Oakley Mens Relax Tee 2.0, Flame Red, Medium** (~96% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGW3HZZY
+- **Authorship, Gift or Craft?: Ready to Publish?** (~94% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HFJ44ZC9
+- **Beyond the Pedals: How Cycling Boosts Your Body, Mind, and Planet** (~94% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DNKNJLYS
+- **Coding for Pediatrics 2024: A Manual for Pediatric Documentation and Payment** (~94% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1610026853
+- **Principles of Human Physiology** (~92% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321819349
+- **Irish Spring Original Body Wash for Men, Cool Fresh Scent, 3.4 fl oz** (~91% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09Q1L39F1
+- **The Five Thrones of Virtue: Book One – Builders, Dreamers, Weavers** (~91% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FPCC5T5D
+- **Level 1 Sound Healing Foundations** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G2J71X7C
+- **Restaurantware 7.5 In Triangle Plastic Sandwich Bags, Easy Tear, 8000 Ct** (~90% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GWZQQ484
+- **Overthinking Journal // 03:00.am // write your thought make your mind empty.: its best journal, Notebook, to w** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B93C1MT7
+- **Research Methods for Social Psychology** (~90% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1118406052
+- **Nasty Gal Asymmetric Button Waistcoat** (~89% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV98N17J
+- **3M 88776 Angle Head Housing Replacement Component** (~90% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G45H8RM5
+- **THE FALL OF THE FAVORITE (Portuguese Edition)** (~84% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0882PKP42
+- **Armani Exchange Men's Center Logo Milano/New York Logo Tee, Black/Crushed Grape, Large** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGZY6HPZ
+- **The Emergence of Latin America in the Nineteenth Century** (~87% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0195084020
+- **Carl Fischer Melodious Etudes for Trombone, Vol. 2** (~86% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00DJU3QJK
+- **Experimental Organic Chemistry** (~89% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0471282502
+- **Brady HX-2000-150-YL PermaSleeve Wire Marking Sleeves, 2.00" Height, 1.496" Width, Polyolefin (B-7642) Yellow ** (~89% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0081JPBEW
+- **Inventory Management: Principles, Concepts and Techniques (Materials Management Logistics Series, 12)** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0792383249
+- **The Rights and Responsibilities of the Modern University: The Rise of the Facilitator University** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1594608989
+- **Paramedic Care: Principles & Practice, Volume 2** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0134569954
+- **Responding to Student Trauma: A Toolkit for Schools in Times of Crisis (Free Spirit Professional®)** (~88% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1631986481
+- **The Cold War: A History in Documents (Pages from History)** (~87% off, verified 2026-12-20 22:03 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0199765987

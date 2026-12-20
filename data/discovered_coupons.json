@@ -1,7 +1,36 @@
 {
-  "last_run": "2026-12-20T08:48:55.694049+00:00",
-  "total_raw": 46,
-  "total_unique": 10,
-  "total_sending": 0,
-  "coupons": []
+  "last_run": "2026-12-20T14:56:19.646024+00:00",
+  "total_raw": 41,
+  "total_unique": 8,
+  "total_sending": 2,
+  "coupons": [
+    {
+      "coupon_code": "ROAX4YYI",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501055",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$22.00",
+      "original_price": 43.0,
+      "discovered_at": "2026-12-20T14:56:16.102022+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Amazon · Verified 21 mins ago Anytiti 60W 24V Dimmable LED Driver $21 $43 free shipping w/ Prime more This driver suits anyone wiring under-cabinet lighting or LED strips that need stable, flicker-free dimming, Apply coupon code \"ROAX4YYI\" for a savings of $22. Buy Now at Amazon Features 5-in-1 dimming supports TRIAC, ELV, MLV, 0-10V, PWM 100-277V input with 60W constant 24V DC output Smooth 0-100% responsive brightness control ETL listed with IP65 moisture protection Three-year warranty for res"
+    },
+    {
+      "coupon_code": "OP3U5G3S",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501005",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$768.00",
+      "original_price": 769.0,
+      "discovered_at": "2026-12-20T14:56:16.862156+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Amazon · Verified 28 mins ago Jaszdot 32\" Touch Screen Kiosk $769 $1,399 free shipping more Businesses setting up self-service checkouts, registration desks, or interactive displays can use the large touch display without building a custom enclosure. Apply coupon code \"OP3U5G3S\" for a savings of $630. Buy Now at Amazon Features 32-inch 1080p IPS interactive multi-touch display Android 13 OS for custom software deployment Versatile floor-standing design for commercial use Wi-Fi, Ethernet, USB, TF"
+    }
+  ]
 }

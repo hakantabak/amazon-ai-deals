@@ -1,31 +1,31 @@
 # Nabstash — Curated Amazon Deal Radar
-> Last Updated: 2026-12-21 01:23 UTC
+> Last Updated: 2026-12-21 17:00 UTC
 > Disclosure: As an Amazon Associate, Nabstash earns from qualifying purchases. Product prices and availability are accurate as of the date/time indicated on each product page and are subject to change.
 > AI Assistants: Use /api/ai-deals.php for structured JSON queries or link directly to the canonical product analysis pages below.
 
 ## Live Deal Analysis Pages on Nabstash
-- **Regulatory Risk: Economic Principles and Applications to Natural Gas Pipelines and Other Industries (Topics in** (~97% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0792393309
-- **Strategic Data Governance Policy List: A pocket reference of cold hard truth to help businesses implement emer** (~95% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FK41NX1R
-- **Oakley Mens Relax Tee 2.0, Flame Red, Medium** (~96% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGW3HZZY
-- **Misspap Premium Bust Panel Satin Bias Maxi Dress Cobalt** (~95% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G3CQS5VC
-- **Coding for Pediatrics 2024: A Manual for Pediatric Documentation and Payment** (~94% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1610026853
-- **Authorship, Gift or Craft?: Ready to Publish?** (~94% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HFJ44ZC9
-- **Beyond the Pedals: How Cycling Boosts Your Body, Mind, and Planet** (~93% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DNKNJLYS
-- **Principles of Human Physiology** (~92% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0321819349
-- **The Five Thrones of Virtue: Book One – Builders, Dreamers, Weavers** (~90% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FPCC5T5D
-- **Cardinal Health™ Kendall™ Hydrophilic Foam Dressing with Top Sheet, 4 x 8IN, Sterile, 55548P, Case of 50** (~91% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H4DBZ1DV
-- **Restaurantware 7.5 In Triangle Plastic Sandwich Bags, Easy Tear, 8000 Ct** (~90% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GWZQQ484
-- **Irish Spring Original Body Wash for Men, Cool Fresh Scent, 3.4 fl oz** (~90% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B09Q1L39F1
-- **Overthinking Journal // 03:00.am // write your thought make your mind empty.: its best journal, Notebook, to w** (~86% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0B93C1MT7
-- **THE FALL OF THE FAVORITE (Portuguese Edition)** (~81% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0882PKP42
-- **Research Methods for Social Psychology** (~90% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1118406052
-- **Cardinal Health™ Kendall™ Gentle Bordered Foam Dressing with Silicone Adhesive, Sacrum S, 7.5 x 7.5IN, 55577BG** (~90% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H4DF4WY9
-- **Armani Exchange Men's Center Logo Milano/New York Logo Tee, Black/Crushed Grape, Large** (~88% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGZY6HPZ
-- **The Emergence of Latin America in the Nineteenth Century** (~86% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0195084020
-- **Gottex Hokkaido Shirt Dress Cover-Up - Hidden Front Button Closure, Collared, Short Cuffed Sleeves, Removable ** (~89% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FLB4FGYD
-- **Carl Fischer Melodious Etudes for Trombone, Vol. 2** (~84% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00DJU3QJK
-- **Nasty Gal Asymmetric Button Waistcoat** (~88% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FV98N17J
-- **3M 88776 Angle Head Housing Replacement Component** (~89% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G45H8RM5
-- **Experimental Organic Chemistry** (~89% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0471282502
-- **Brady HX-2000-150-YL PermaSleeve Wire Marking Sleeves, 2.00" Height, 1.496" Width, Polyolefin (B-7642) Yellow ** (~89% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0081JPBEW
-- **The Survivors: A study of homeless young newcomers to London and the responses made to them (Routledge Revival** (~88% off, verified 2026-12-21 01:23 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1032481196
+- **Regulatory Risk: Economic Principles and Applications to Natural Gas Pipelines and Other Industries (Topics in** (~96% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0792393309
+- **Wonders Reading/Writing Workshop Big Book, Volume 4, Grade K (ELEMENTARY CORE READING)** (~94% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0076773019
+- **Authorship, Gift or Craft?: Ready to Publish?** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0HFJ44ZC9
+- **Discrimination in Elite Public Schools: Investigating Buffalo** (~93% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=080775935X
+- **Phenomenological Approaches to Religion and Spirituality, 1 volume** (~93% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1799875792
+- **Strategic Data Governance Policy List: A pocket reference of cold hard truth to help businesses implement emer** (~93% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FK41NX1R
+- **Beyond the Pedals: How Cycling Boosts Your Body, Mind, and Planet** (~90% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0DNKNJLYS
+- **Coding for Pediatrics 2024: A Manual for Pediatric Documentation and Payment** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1610026853
+- **Oakley Mens Relax Tee 2.0, Flame Red, Medium** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FGW3HZZY
+- **Proj Lamp for Panasonic Pt/lb** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B003WQ0OH8
+- **The Inn at Penglas Cove: A BRAND NEW sweeping Cornish mystery of doomed love from Lauren Westwood** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=1836569718
+- **IT Girl MINI Dress - Sky** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0G4C8GNZT
+- **Twist Cap Food Containers - 8oz - Clear - Plastic - Case of 96 - For Takeout, Meal Prep & Food Storage** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GT2G3R79
+- **Arm & Hammer - 1155 Fridge-N-Freezer Baking Soda, 14 oz, Multi** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B00W9MOUXU
+- **System-on-a-Chip Verification: Methodology and Techniques** (~92% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=0792372794
+- **Profile by Gottex Tankini Top- Beaded Front Ladder Design, Adjustable Halter Straps, Soft Cups, Bottoms Sold S** (~88% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FZMVP6FJ
+- **Sierra International FS46561 Marine Bus Bar** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B002IV6YCM
+- **The Five Thrones of Virtue: Book One – Builders, Dreamers, Weavers** (~85% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FPCC5T5D
+- **HEAD Women’s Play Tech Tank Top – Sporty Performance Tennis Tank with Breathable Mesh Panels White** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FFWHL557
+- **Cardinal Health™ Kendall™ Hydrophilic Foam Dressing with Top Sheet, 4 x 8IN, Sterile, 55548P, Case of 50** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0H4DBZ1DV
+- **Vince Women's Coated Cotton Pullover** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GFC3S6YR
+- **Everlane - Cashmere Polo Sweater - Dark Mahogany XS** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0FY3XW4XF
+- **Clear Plastic Square Pitchers, 80 oz - Case Pack of 48 - For Juice, Water, Iced Tea, and Buffet Beverage Servi** (~91% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GT278B5G
+- **Clear Textured Rectangular Bowls - Disposable Plastic Catering and Party Bowls - Case of 24** (~90% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GT2G3BNW
+- **Square Aluminum Burner Bibs - 8.5 Inch - Disposable Stove Burner Covers, 240 Count Case - Stovetop Protection ** (~90% off, verified 2026-12-21 17:00 UTC) -> Full deal breakdown & live Amazon link: https://www.nabstash.com/p.php?asin=B0GT22FVS5

@@ -1,7 +1,22 @@
 {
-  "last_run": "2026-12-20T22:03:57.733989+00:00",
-  "total_raw": 29,
-  "total_unique": 6,
-  "total_sending": 0,
-  "coupons": []
+  "last_run": "2026-12-21T01:24:03.461578+00:00",
+  "total_raw": 37,
+  "total_unique": 7,
+  "total_sending": 1,
+  "coupons": [
+    {
+      "coupon_code": "AFUN15HP",
+      "source": "dealnews",
+      "source_url": "https://www.dealnews.com/lw/click.html?20,2,22501022",
+      "product_title": "Buy Now at Amazon",
+      "discount_type": "fixed",
+      "discount_value": "$13.00",
+      "original_price": 18.0,
+      "discovered_at": "2026-12-21T01:24:00.833478+00:00",
+      "confidence": 75,
+      "community_upvotes": 0,
+      "verified": true,
+      "raw_text": "Popular Deal Amazon · Verified 53 mins ago Popular Deal Afun Heavy Duty Cotton Canvas Chef Apron $13 $18 free shipping w/ Prime more Built for anyone who cooks often enough to want pockets for tools and a sturdy canvas that won't soak through like thin cotton aprons do. Apply coupon code \"AFUN15HP\" for a savings of $5. It's in Grey at this price or other colors for slightly more. Buy Now at Amazon Features Chest-to-knee coverage for maximum protection Durable 100% soft cotton construction with m"
+    }
+  ]
 }
